@@ -41,12 +41,18 @@ def verify_zip(data, manifest, digest):
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         if z.testzip() is not None:
             raise ValueError('ZIP CRC check failed')
-        if f'{name}.dll' not in z.namelist():
-            raise ValueError('Missing plugin DLL')
-        local = json.loads(z.read(f'{name}.json'))
+        # Dalamud runs on Windows: root filenames are case insensitive.
+        names = z.namelist()
+        def root_file(suffix):
+            matches = [p for p in names if p.casefold() == (name + suffix).casefold()]
+            if len(matches) != 1:
+                raise ValueError(f'Missing or ambiguous {suffix}: ' + repr([p for p in names if p.lower().endswith(suffix) and ("/" not in p or name.lower() in p.lower())][:20]))
+            return matches[0]
+        root_file('.dll')
+        local = json.loads(z.read(root_file('.json')))
     for key in ('InternalName', 'AssemblyVersion', 'DalamudApiLevel'):
         if local.get(key) != manifest.get(key):
-            raise ValueError(f'ZIP manifest mismatch: {key}')
+            raise ValueError(f'ZIP manifest mismatch: {key}: ZIP={local.get(key)!r}, catalog={manifest.get(key)!r}')
 
 
 def index(entries):
