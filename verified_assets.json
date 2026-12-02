@@ -103,6 +103,14 @@
     "version": "7.30.0.7",
     "api": 13
   },
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/813122987": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.26/GatherbuddyReborn.zip",
+    "digest": "sha256:fc15b52b3966128285b7365168a83a4c1c58ea27d4f767b4a70d58a50232a00f",
+    "size": 3781612,
+    "name": "GatherbuddyReborn",
+    "version": "7.30.0.26",
+    "api": 13
+  },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812547852": {
     "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HuntHelper-v7.30.0.2/HuntHelper.zip",
     "digest": "sha256:137f8142a21818be3f3451a3fc3234ba9ac6f65bdedac0ccdd57f9925e12fe3a",
@@ -333,6 +341,14 @@
     "size": 533396,
     "name": "TextAdvance",
     "version": "7.30.0.3",
+    "api": 13
+  },
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/790752144": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Crossingway-v7.30.0.2/Crossingway.zip",
+    "digest": "sha256:6da22ac1ff74d210cd189b8305ac3bd621c71070b8076b511928474448dc4bd9",
+    "size": 1514256,
+    "name": "Crossingway",
+    "version": "7.30.0.2",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812629349": {

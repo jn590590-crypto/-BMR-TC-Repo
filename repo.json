@@ -465,6 +465,45 @@
     "LastUpdate": 1796048350
   },
   {
+    "Author": "The Combat Reborn Team",
+    "Name": "GatherBuddy Reborn",
+    "InternalName": "GatherbuddyReborn",
+    "AssemblyVersion": "7.30.0.26",
+    "Description": "採集與釣魚的助手：用物品名稱找出採集點與釣場，追蹤限時採集點的出現時間與天氣，並可自動採集。\n- 自動採集（啟用後才開始）：依清單自動導航、採集並收滿指定數量，途中可自動精選、精製魔晶石與修理；需搭配 vnavmesh，跨區移動可搭配 Lifestream，釣魚可搭配 AutoHook\n- 自動採集清單：可從 TeamCraft 匯入，其他插件也能把缺的素材加進來（例如 Artisan）；限時採集點的道具會顯示預估還要多久才採得完\n- 提醒與採集視窗：依採集點出現時間與天氣提醒，可自訂多組採集清單快速切換\n- 釣魚計時器、刺魚輔助工具、釣魚紀錄與統計\n- 指令 /gbr 開啟主視窗，/gather <物品名稱> 標出最近的採集點並傳送過去\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/ffxiv-tc-port/GatherbuddyReborn",
+    "Tags": [
+      "Gathering",
+      "Automation",
+      "Botany",
+      "Mining",
+      "Fishing",
+      "採集",
+      "釣魚",
+      "園藝師",
+      "採掘師",
+      "漁師",
+      "大地使者",
+      "採集點",
+      "GBR"
+    ],
+    "CategoryTags": [
+      "Jobs"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GatherbuddyReborn.png",
+    "Punchline": "查詢採集點與釣場，並可自動導航採集。",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.26/GatherbuddyReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.26/GatherbuddyReborn.zip",
+    "Changelog": "- 自動採集清單：把道具拖到已經有同一道具的清單上時，不再把它從原本的清單刪掉（原本會直接消失）\n- 自動採集清單有某一份讀不懂時只略過那一份並在聊天視窗提示，原內容照樣留在存檔裡不會被刪；整份讀不懂時也不再立即用空白清單覆寫原檔",
+    "LastUpdate": 1796050275
+  },
+  {
     "Author": "img02",
     "Name": "Hunt Helper",
     "InternalName": "HuntHelper",
@@ -1467,6 +1506,44 @@
     "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TextAdvance-v7.30.0.3/TextAdvance.zip",
     "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白",
     "LastUpdate": 1796048374
+  },
+  {
+    "Author": "Styr1x, PlusoneChiang",
+    "Name": "Crossingway",
+    "InternalName": "Crossingway",
+    "AssemblyVersion": "7.30.0.2",
+    "Description": "在遊戲畫面內顯示以 Chromium 渲染的網頁疊加層，全螢幕下也能使用；可顯示 IINACT／ACT 的戰鬥數據、cactbot 時間軸、YouTube 或任意網頁。\n- 每個疊加層可各自設定縮放、不透明度、影格率、鎖定、點擊穿透與靜音\n- 非戰鬥中或 PvP 中自動隱藏\n- 依 ACT／IINACT 是否執行，自動啟用或停用對應的疊加層\n- 每個疊加層可套用自訂 CSS\n- 按設定按鈕或輸入 /cw config 開啟設定\n- 不開 ACT 要顯示戰鬥數據時，需搭配 IINACT\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/ffxiv-tc-port/Crossingway",
+    "Tags": [
+      "framework",
+      "browser",
+      "inlay",
+      "overlay",
+      "chromium",
+      "act",
+      "疊加層",
+      "網頁",
+      "瀏覽器",
+      "傷害統計",
+      "戰鬥數據",
+      "DPS"
+    ],
+    "CategoryTags": [
+      "UI"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Crossingway.png",
+    "Punchline": "在遊戲畫面上顯示網頁疊加層，例如戰鬥數據。",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Crossingway-v7.30.0.2/Crossingway.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Crossingway-v7.30.0.2/Crossingway.zip",
+    "Changelog": "- 維護更新（插件本身不變）",
+    "LastUpdate": 1795595867
   },
   {
     "Author": "Usagi, PlusoneChiang",
