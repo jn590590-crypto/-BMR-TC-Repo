@@ -1,9 +1,10 @@
-name: Sync BMR API13
+name: Sync all TC API13 plugins
 on:
   workflow_dispatch:
   push:
     paths:
       - 'sync.py'
+      - 'test_sync.py'
       - '.github/workflows/sync.yml'
   schedule:
     - cron: '23 * * * *'
@@ -15,19 +16,29 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - name: Run regression tests
+        run: python3 -m unittest -q test_sync
       - name: Verify upstream and generate manifest
+        id: verify
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 sync.py
-      - name: Publish only verified manifest
+      - name: Publish verified manifests
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add repo.json
+          for f in verified_assets.json sync_report.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if ! git diff --cached --quiet; then
-            git commit -m 'Sync verified BMR API13 manifest'
+            git commit -m 'Sync verified TC API13 manifests'
             git push
           fi
+      - name: Report sync failures
+        if: steps.verify.outcome == 'failure'
+        run: exit 1

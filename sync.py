@@ -1,5 +1,6 @@
-"""Mirror one API13 BMR manifest, resolving GitHub asset IDs without changing binaries."""
+"""Mirror all upstream API13 plugin manifests, resolving GitHub asset IDs without changing binaries."""
 import copy
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import io
 import json
@@ -10,11 +11,10 @@ import urllib.request
 import zipfile
 
 UPSTREAM = 'https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/repo.json'
-NAME = 'BossModReborn'
 API_PREFIX = 'https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/'
 DIRECT_PREFIX = 'https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/'
 FIELDS = ('DownloadLinkInstall', 'DownloadLinkUpdate')
-MINIMUM = (7, 30, 0, 105)
+MINIMUM = {'BossModReborn': (7, 30, 0, 105)}
 
 
 def get(url, accept):
@@ -33,6 +33,7 @@ def version(value):
 
 
 def verify_zip(data, manifest, digest):
+    name = manifest['InternalName']
     if not re.fullmatch(r'sha256:[0-9a-fA-F]{64}', digest or ''):
         raise ValueError('Missing valid upstream asset digest')
     if 'sha256:' + hashlib.sha256(data).hexdigest() != digest.lower():
@@ -40,67 +41,121 @@ def verify_zip(data, manifest, digest):
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         if z.testzip() is not None:
             raise ValueError('ZIP CRC check failed')
-        if f'{NAME}.dll' not in z.namelist():
-            raise ValueError('Missing BMR DLL')
-        local = json.loads(z.read(f'{NAME}.json'))
+        if f'{name}.dll' not in z.namelist():
+            raise ValueError('Missing plugin DLL')
+        local = json.loads(z.read(f'{name}.json'))
     for key in ('InternalName', 'AssemblyVersion', 'DalamudApiLevel'):
         if local.get(key) != manifest.get(key):
             raise ValueError(f'ZIP manifest mismatch: {key}')
 
 
-def transform(upstream, previous=None, fetch=get):
-    entries = [x for x in upstream if x.get('InternalName') == NAME]
-    if len(entries) != 1:
-        raise ValueError('Expected exactly one BMR manifest')
-    original = entries[0]
-    if original.get('DalamudApiLevel') != 13:
-        raise ValueError('Upstream BMR no longer API13; review manually')
-    current_version = version(original['AssemblyVersion'])
-    floor = MINIMUM
+def index(entries):
+    result = {}
+    if not isinstance(entries, list):
+        raise ValueError('Manifest must be a list')
+    for entry in entries:
+        name = entry['InternalName']
+        if not re.fullmatch(r'[A-Za-z0-9_.-]+', name) or name in result:
+            raise ValueError('Invalid or duplicate InternalName')
+        result[name] = entry
+    return result
+
+
+def convert(original, previous, cache, fetch=get):
+    name = original['InternalName']
+    v = original['AssemblyVersion']
+    floor = MINIMUM.get(name, (0, 0, 0, 0))
     if previous:
-        if len(previous) != 1 or previous[0].get('InternalName') != NAME:
-            raise ValueError('Unexpected existing mirror contents')
-        floor = max(floor, version(previous[0]['AssemblyVersion']))
-    if current_version < floor:
+        floor = max(floor, version(previous['AssemblyVersion']))
+    if version(v) < floor:
         raise ValueError('Refusing version downgrade')
-    # Do not advertise unverified testing builds.
-    if any(v for k, v in original.items() if k.startswith('DownloadLink') and k not in FIELDS):
+    if any(value for key, value in original.items() if key.startswith('DownloadLink') and key not in FIELDS):
         raise ValueError('Additional download channel needs manual review')
     result = copy.deepcopy(original)
-    resolved = {}
+    verified = {}
     for key in FIELDS:
         source = original[key]
-        if source in resolved:
-            result[key] = resolved[source]
-            continue
         if not source.startswith(API_PREFIX) or not source[len(API_PREFIX):].isdigit():
             raise ValueError('Unexpected upstream download URL; review manually')
+        expected = DIRECT_PREFIX + name + '-v' + v + '/' + name + '.zip'
+        if source in verified:
+            result[key] = verified[source]['url']
+            continue
         asset = json.loads(fetch(source, 'application/vnd.github+json'))
         if str(asset.get('id')) != source[len(API_PREFIX):] or asset.get('state') != 'uploaded':
             raise ValueError('Asset identity or state mismatch')
-        direct = asset['browser_download_url']
-        expected = DIRECT_PREFIX + NAME + '-v' + original['AssemblyVersion'] + '/' + NAME + '.zip'
-        if direct != expected or asset.get('name') != NAME + '.zip':
+        if asset.get('browser_download_url') != expected or asset.get('name') != name + '.zip':
             raise ValueError('Unexpected release tag or ZIP filename')
-        data = fetch(direct, 'application/zip')
-        if len(data) != asset.get('size'):
-            raise ValueError('ZIP size mismatch')
-        verify_zip(data, original, asset.get('digest'))
-        result[key] = resolved[source] = direct
-    if any(result[k] != v for k, v in original.items() if k not in FIELDS):
+        digest = asset.get('digest')
+        if not re.fullmatch(r'sha256:[0-9a-fA-F]{64}', digest or ''):
+            raise ValueError('Missing valid upstream asset digest')
+        record = {'url': expected, 'digest': digest, 'size': asset['size'],
+                  'name': name, 'version': v, 'api': original['DalamudApiLevel']}
+        if cache.get(source) != record:
+            data = fetch(expected, 'application/zip')
+            if len(data) != asset['size']:
+                raise ValueError('ZIP size mismatch')
+            verify_zip(data, original, digest)
+        result[key] = expected
+        verified[source] = record
+    if any(result[k] != value for k, value in original.items() if k not in FIELDS):
         raise AssertionError('Unexpected metadata change')
-    return [result]
+    return result, verified
+
+
+def transform(upstream, previous=None, cache=None, fetch=get, workers=6):
+    originals = index(upstream)
+    prior = index(previous or [])
+    cache = cache or {}
+    if not originals:
+        raise ValueError('Refusing empty upstream manifest')
+    def work(item):
+        name, original = item
+        if original.get('DalamudApiLevel') != 13:
+            return name, None, {}, 'Excluded: not API13'
+        try:
+            result, verified = convert(original, prior.get(name), cache, fetch)
+            return name, result, verified, None
+        except Exception as exc:
+            # Only retain previously published entries; never publish an unverified new one.
+            old = prior.get(name)
+            if old and old.get('DalamudApiLevel') == 13:
+                return name, old, {k: v for k, v in cache.items() if v.get('name') == name}, str(exc)
+            return name, None, {}, str(exc)
+    result, records, errors, excluded = [], {}, {}, {}
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for name, entry, verified, error in pool.map(work, originals.items()):
+            if entry is not None:
+                result.append(entry)
+                records.update(verified)
+            if error:
+                (excluded if error.startswith('Excluded:') else errors)[name] = error
+                print(f'{name}: {error}', flush=True)
+            else:
+                print(f"{name}: verified {entry['AssemblyVersion']}", flush=True)
+    return result, records, errors, excluded
+
+
+def write_json(path, value):
+    tmp = path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    tmp.replace(path)
 
 
 def main():
-    path = Path(__file__).with_name('repo.json')
-    previous = json.loads(path.read_text(encoding='utf-8')) if path.exists() else None
+    root = Path(__file__).parent
+    path, state = root / 'repo.json', root / 'verified_assets.json'
+    previous = json.loads(path.read_text(encoding='utf-8')) if path.exists() else []
+    cache = json.loads(state.read_text(encoding='utf-8')) if state.exists() else {}
     upstream = json.loads(get(UPSTREAM, 'application/json'))
-    result = transform(upstream, previous)
-    tmp = path.with_suffix('.tmp')
-    tmp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    tmp.replace(path)
-    print('Verified BMR version:', result[0]['AssemblyVersion'])
+    result, records, errors, excluded = transform(upstream, previous, cache)
+    write_json(path, result)
+    write_json(state, records)
+    write_json(root / 'sync_report.json', {'upstream': len(upstream), 'published': len(result),
+               'verified_current': len(result) - sum(name in index(result) for name in errors),
+               'errors': errors, 'excluded': excluded})
+    print(f'Published {len(result)}/{len(upstream)}; errors: {len(errors)}; excluded: {len(excluded)}')
+    return bool(errors)
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit(main())
