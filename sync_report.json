@@ -3,8 +3,8 @@
   "published": 71,
   "verified_current": 71,
   "errors": {
-    "GatherbuddyReborn": "Missing plugin DLL",
-    "Crossingway": "ZIP manifest mismatch: AssemblyVersion"
+    "GatherbuddyReborn": "ZIP manifest mismatch: InternalName: ZIP='GatherBuddyReborn', catalog='GatherbuddyReborn'",
+    "Crossingway": "ZIP manifest mismatch: AssemblyVersion: ZIP='7.30.0', catalog='7.30.0.2'"
   },
   "excluded": {}
 }
