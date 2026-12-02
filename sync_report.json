@@ -1,0 +1,10 @@
+{
+  "upstream": 73,
+  "published": 71,
+  "verified_current": 71,
+  "errors": {
+    "GatherbuddyReborn": "Missing plugin DLL",
+    "Crossingway": "ZIP manifest mismatch: AssemblyVersion"
+  },
+  "excluded": {}
+}
