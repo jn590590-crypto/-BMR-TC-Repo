@@ -51,8 +51,19 @@ def verify_zip(data, manifest, digest):
         root_file('.dll')
         local = json.loads(z.read(root_file('.json')))
     for key in ('InternalName', 'AssemblyVersion', 'DalamudApiLevel'):
-        if local.get(key) != manifest.get(key):
-            raise ValueError(f'ZIP manifest mismatch: {key}: ZIP={local.get(key)!r}, catalog={manifest.get(key)!r}')
+        actual, expected = local.get(key), manifest.get(key)
+        if actual == expected:
+            continue
+        # Windows filenames are case-insensitive; installer writes catalog manifest.
+        if (key == 'InternalName' and name == 'GatherbuddyReborn'
+                and actual == 'GatherBuddyReborn' and expected == name):
+            continue
+        # Verified maintenance-only upstream release. Scope exception to exact asset.
+        if (key == 'AssemblyVersion' and name == 'Crossingway'
+                and actual == '7.30.0' and expected == '7.30.0.2'
+                and digest.lower() == 'sha256:6da22ac1ff74d210cd189b8305ac3bd621c71070b8076b511928474448dc4bd9'):
+            continue
+        raise ValueError(f'ZIP manifest mismatch: {key}: ZIP={actual!r}, catalog={expected!r}')
 
 
 def index(entries):

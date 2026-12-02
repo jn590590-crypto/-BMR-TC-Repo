@@ -109,5 +109,28 @@ class Mirror(unittest.TestCase):
         self.assertEqual(len(result),1)
         self.assertIn('BossModReborn',errors)
 
+    def test_gatherbuddy_windows_casing(self):
+        entry, files = fixture('GatherbuddyReborn','7.30.0.26',4)
+        local = dict(entry, InternalName='GatherBuddyReborn')
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf,'w') as z:
+            z.writestr('GatherBuddyReborn.dll',b'test')
+            z.writestr('GatherBuddyReborn.json',json.dumps(local))
+        data = buf.getvalue()
+        digest = 'sha256:' + hashlib.sha256(data).hexdigest()
+        verify_zip(data,entry,digest)
+        with self.assertRaises(ValueError):
+            verify_zip(data,dict(entry,DalamudApiLevel=14),digest)
+
+    def test_crossingway_different_digest_rejected(self):
+        entry, files = fixture('Crossingway','7.30.0.2',4)
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf,'w') as z:
+            z.writestr('Crossingway.dll',b'test')
+            z.writestr('Crossingway.json',json.dumps(dict(entry, AssemblyVersion='7.30.0')))
+        data = buf.getvalue()
+        with self.assertRaises(ValueError):
+            verify_zip(data,entry,'sha256:' + hashlib.sha256(data).hexdigest())
+
 if __name__ == '__main__':
     unittest.main()
