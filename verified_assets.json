@@ -7,12 +7,12 @@
     "version": "7.30.0.2",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/825269626": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.51/Artisan.zip",
-    "digest": "sha256:de1e93c28049d80190ed3af42ec407ef17be0610a02938fa9f36bd9ab54be7e8",
-    "size": 3960388,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/826641138": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.57/Artisan.zip",
+    "digest": "sha256:ef970a21c178990712662916a6a00fc8ace7d7660f5ab174fb0ca8d6d7fe0ee0",
+    "size": 3967266,
     "name": "Artisan",
-    "version": "7.30.0.51",
+    "version": "7.30.0.57",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/824910269": {
@@ -367,12 +367,12 @@
     "version": "7.30.0.6",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/825350348": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.60/ICE.zip",
-    "digest": "sha256:3e63709ec17b6e39142244b8762fae989cfadbd489cbbf70df8b9b10bafe8c9a",
-    "size": 2572326,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/828016834": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.80/ICE.zip",
+    "digest": "sha256:5c7106d148c779f3934fc94045461e66403e89df9f8ae631f7e6644be571b58e",
+    "size": 2705863,
     "name": "ICE",
-    "version": "7.30.0.60",
+    "version": "7.30.0.80",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758405140": {
@@ -407,12 +407,12 @@
     "version": "7.30.0.6",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/824943861": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.47/TCToolbox.zip",
-    "digest": "sha256:000d226e398f4570c414a94a665cbae448c65378a5961e4cc36d73d8f7aeeac8",
-    "size": 2068667,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/827401973": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.49/TCToolbox.zip",
+    "digest": "sha256:0f4f6800a84f45610752f0aa6ec3af6ef53bf8fdecf4e7896cde498e139181c5",
+    "size": 2107418,
     "name": "TCToolbox",
-    "version": "7.30.0.47",
+    "version": "7.30.0.49",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758410639": {
