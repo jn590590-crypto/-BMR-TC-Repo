@@ -7,12 +7,12 @@
     "version": "7.30.0.2",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/833146981": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.60/Artisan.zip",
-    "digest": "sha256:e9f4ab55ae16a9787513067e455e62f988f9014d8a9fabd28fb968ef4c73317d",
-    "size": 3973473,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/836756717": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.62/Artisan.zip",
+    "digest": "sha256:8f0c2b231f65ebb06d6c1a08cbfb183fa29fdd3fb77af4b6036a631fd19e2968",
+    "size": 3975740,
     "name": "Artisan",
-    "version": "7.30.0.60",
+    "version": "7.30.0.62",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/824910269": {
@@ -31,12 +31,12 @@
     "version": "7.30.0.27",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/824911179": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.26/AutoRetainer.zip",
-    "digest": "sha256:a66b136e6796306d1038a48d2f268615e656e1339631b6f00611686afab77b8f",
-    "size": 1989932,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/836017149": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.27/AutoRetainer.zip",
+    "digest": "sha256:22cd57aa8fecfa3497125024afe7787cdfdfd6aa5cb6686a8509e0bf3f336cec",
+    "size": 1990088,
     "name": "AutoRetainer",
-    "version": "7.30.0.26",
+    "version": "7.30.0.27",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812996582": {
@@ -367,12 +367,12 @@
     "version": "7.30.0.6",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/833908857": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.87/ICE.zip",
-    "digest": "sha256:dc5915edd27ef2770b7f46a89f366e9854ac966ca990c0deaf4864647efaebdf",
-    "size": 2761721,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/836700324": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.93/ICE.zip",
+    "digest": "sha256:fa4497af2f22eaa84b5e12b714e7487094e8f45a6b41ba621669c83eb2009448",
+    "size": 2798455,
     "name": "ICE",
-    "version": "7.30.0.87",
+    "version": "7.30.0.93",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758405140": {
