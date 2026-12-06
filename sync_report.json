@@ -1,7 +1,9 @@
 {
   "upstream": 73,
   "published": 73,
-  "verified_current": 73,
-  "errors": {},
+  "verified_current": 72,
+  "errors": {
+    "ChatTwo": "HTTP Error 502: Bad Gateway"
+  },
   "excluded": {}
 }
