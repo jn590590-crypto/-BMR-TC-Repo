@@ -31,12 +31,12 @@
     "version": "7.30.0.31",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841228803": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.36/AutoRetainer.zip",
-    "digest": "sha256:8118cf343821bc8fb48db17c34f56dd28e87242bc6b705b8ca4e3a778d175a9d",
-    "size": 2009085,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/848299156": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.37/AutoRetainer.zip",
+    "digest": "sha256:6ae9c68c5d99fe648ad2cde9747f257286ed6c78ceeefbed9983ee3d2df64381",
+    "size": 2011530,
     "name": "AutoRetainer",
-    "version": "7.30.0.36",
+    "version": "7.30.0.37",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845581691": {
@@ -295,12 +295,12 @@
     "version": "7.30.0.43",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845582424": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/XivTreasureParty-v7.30.0.9/XivTreasureParty.zip",
-    "digest": "sha256:b35e5f5eb738bc392e42711c7ae8cbb1aa1dfa9804547aff7d6ea75b5888324a",
-    "size": 199843,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845827841": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/XivTreasureParty-v7.30.0.11/XivTreasureParty.zip",
+    "digest": "sha256:a4b6270357fb7ed9886c1abd89a0acba8cd73fd6f690f37254757ef6802a64de",
+    "size": 206176,
     "name": "XivTreasureParty",
-    "version": "7.30.0.9",
+    "version": "7.30.0.11",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845560918": {
