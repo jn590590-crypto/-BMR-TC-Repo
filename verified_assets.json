@@ -287,12 +287,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/852030995": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.55/WrathCombo.zip",
-    "digest": "sha256:6972de87252c6105d23dcad9a1017b079bd04b7b1ff68b8e4c6e3b9cfcf150b4",
-    "size": 1452663,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/855093677": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.57/WrathCombo.zip",
+    "digest": "sha256:74fdd15d83ed36ebcf975c396a3dca204ec68683b20fc740727128db0847ff6b",
+    "size": 1459741,
     "name": "WrathCombo",
-    "version": "7.30.0.55",
+    "version": "7.30.0.57",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845827841": {
