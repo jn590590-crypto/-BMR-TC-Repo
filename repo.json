@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.130",
+    "AssemblyVersion": "7.30.0.134",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.130/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.130/BossModReborn.zip",
-    "Changelog": "- 深層迷宮尋路：這一層關閉、但沒記門口的通道也會擋住，不再往不存在的通道走（設定「深層迷宮尋路：補封沒記門口的關閉通道」，預設開）",
-    "LastUpdate": 1796988625,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.134/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.134/BossModReborn.zip",
+    "Changelog": "- 深層迷宮雷達：未啟用的石塚改成外圈邊線，不再墊淺灰圓片；寶箱一律畫在石塚上面，不會被蓋住\n- 深層迷宮雷達：金、銀寶箱開過後也會從小地圖扣掉，不再留著「?」",
+    "LastUpdate": 1797053655,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.66",
+    "AssemblyVersion": "7.30.0.67",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.66/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.66/TCToolbox.zip",
-    "Changelog": "- 新增 #118 登入失敗不關遊戲（預設關）：標題畫面按「開始」連不上大廳時，按下錯誤視窗的確定改成回到標題、不結束遊戲，讓 AutoRetainer 等插件可以重試登入",
-    "LastUpdate": 1796973156
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.67/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.67/TCToolbox.zip",
+    "Changelog": "- 移除「深層迷宮陷阱與寶藏顯示到 Mappy」：深層迷宮沒有遊戲地圖，這個功能一直無法在深宮顯示標記；陷阱與寶藏請看 BossModReborn 深層迷宮雷達",
+    "LastUpdate": 1796999297
   },
   {
     "Author": "daemitus, MidoriKami",
@@ -2174,7 +2174,7 @@
     "Author": "MidoriKami",
     "Name": "Mappy",
     "InternalName": "Mappy",
-    "AssemblyVersion": "7.30.0.13",
+    "AssemblyVersion": "7.30.0.16",
     "Description": "以獨立視窗取代遊戲內建的地圖，按地圖鍵開啟的就是它。輸入 /mappy 開啟設定。\n\n- 地圖視窗可縮放、鎖定、淡出，每種圖示可個別設定是否顯示、大小與顏色\n- 搜尋地圖、乙太之光與興趣點；任務、F.A.T.E.、旗標紀錄各有清單視窗，點一下就置中地圖\n- 好友與公會成員分色顯示；新月島與博茲雅的緊急遭遇戰顯示階段、剩餘時間與參加人數\n- 右鍵「移動到這裡」、點都市傳送網標記傳送（需搭配 Lifestream）\n- 在地圖上畫出 vnavmesh 正在走的路線（需搭配 vnavmesh）\n- 其他插件可以把標記與路線畫到這張地圖上\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Mappy",
@@ -2197,10 +2197,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Mappy.png",
     "Punchline": "取代遊戲內建地圖，可自訂圖示並加上搜尋與清單。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.13/Mappy.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.13/Mappy.zip",
-    "LastUpdate": 1796879464,
-    "Changelog": "- 設定用語改成台服的「公會」（原寫「部隊」）\n- 設定的地圖功能、外觀、玩家分頁改成可收合的分組，點標題才展開（功能不變）"
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.16/Mappy.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.16/Mappy.zip",
+    "LastUpdate": 1797008635,
+    "Changelog": "- 深色地圖的藍灰水面只畫在主城、野外、住宅區與無名島，迷宮挑戰、討伐戰、大型任務、深層迷宮等副本不再被塗成水；設定「外觀 → 地圖風格」新增「把海、湖、河畫成藍灰」開關（預設開）\n- 深色地圖把海、湖、河畫成藍灰：參考官方地圖的綠色水面自動辨識，水裡較亮的是淺水與海底高處；導航網格地形裡走得到（游得到）的水比走不到的水面亮"
   },
   {
     "Author": "MidoriKami",

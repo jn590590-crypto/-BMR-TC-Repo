@@ -55,12 +55,12 @@
     "version": "7.30.0.6",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/865102236": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.130/BossModReborn.zip",
-    "digest": "sha256:4662a97043795241c831c9e17c76db32b176b9d6c0e9f122f924391a26b85e87",
-    "size": 10837341,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/868766051": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.134/BossModReborn.zip",
+    "digest": "sha256:f794796ba85a945a8760908ba1177b211a70eb5e9f83ad571857def942efa31b",
+    "size": 10860894,
     "name": "BossModReborn",
-    "version": "7.30.0.130",
+    "version": "7.30.0.134",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999156": {
@@ -407,12 +407,12 @@
     "version": "7.30.0.9",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/864198247": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.66/TCToolbox.zip",
-    "digest": "sha256:ff641def156e4cde8dcbd1e86c0b41926d488ec380811cd51e901cef9de54fb8",
-    "size": 2248177,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/865749539": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.67/TCToolbox.zip",
+    "digest": "sha256:ebc93f3552cba277705e295f00103ba4aaff5d0c43319796078a50208623eb67",
+    "size": 2237457,
     "name": "TCToolbox",
-    "version": "7.30.0.66",
+    "version": "7.30.0.67",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613715": {
@@ -503,12 +503,12 @@
     "version": "7.30.0.3",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858786745": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.13/Mappy.zip",
-    "digest": "sha256:afa48b2440469d3f1d6806a12877bc24b79d38bfd51e05fdc7e6a32ef83bdc61",
-    "size": 375164,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/866349786": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.16/Mappy.zip",
+    "digest": "sha256:986e4d42a504fc050f43a96da48416a400a7ec3c2a31da57c041d61d51bb7c9a",
+    "size": 413648,
     "name": "Mappy",
-    "version": "7.30.0.13",
+    "version": "7.30.0.16",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858846780": {
