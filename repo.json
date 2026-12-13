@@ -153,7 +153,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.43",
+    "AssemblyVersion": "7.30.0.47",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.43/AutoRetainer.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.43/AutoRetainer.zip",
-    "Changelog": "- 多角色模式：連線錯誤時自動按確定、換角按「開始」都多記一行紀錄（只多記錄，行為不變）",
-    "LastUpdate": 1796970827,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.47/AutoRetainer.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.47/AutoRetainer.zip",
+    "Changelog": "- 大國防聯軍自動繳交挑下一件時保護清單只讀一次，不再每件各複製一次整理計畫（行為不變）\n- 大國防聯軍自動繳交挑下一件時軍票倍率只算一次，不再每個候選各配置一次狀態清單（行為不變）",
+    "LastUpdate": 1797154806,
     "CategoryTags": [
       "Inventory"
     ]
@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.140",
+    "AssemblyVersion": "7.30.0.145",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.140/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.140/BossModReborn.zip",
-    "Changelog": "- 深層迷宮：寶箱被聽覺或接近型的怪擋住、延後 60 秒仍沒讓開時，本層改成不開它，不再直接走進怪的範圍（視覺型的怪照舊）\n- 紛爭前線等 PvP 區域：AI 只畫閃避路線、不再替你自動走位（手動移動完全不受影響；AI 視窗與資訊列會標示「PvP 只畫線」）",
-    "LastUpdate": 1797097156,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.145/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.145/BossModReborn.zip",
+    "Changelog": "- 設定視窗與模組清單開著時，每個說明圖示與圖示按鈕不再每幀多配置一塊記憶體（畫面與操作不變）\n- AI 診斷：危險區將生效角色卻沒動時，記錄多列兩種原因（AI 到點停留、魔陶器使用後遊戲約 1 秒不收移動）；只多記錄，行為不變\n- 監獄廢墟托托・拉克千獄 霸星蛛蠍：「震撼領域」（沒有讀條、首領身邊 9 米）改為常駐危險區，遠程與治療職業的 AI 不再站在王身邊",
+    "LastUpdate": 1797153062,
     "CategoryTags": [
       "Jobs"
     ]
@@ -920,7 +920,7 @@
     "Author": "Kouzukii",
     "Name": "Price Insight",
     "InternalName": "PriceInsight",
-    "AssemblyVersion": "7.30.0.11",
+    "AssemblyVersion": "7.30.0.12",
     "Description": "當你將滑鼠移到道具上時，會在下方顯示該道具的普通品/高品質市場佈告板價格，以及最近一次的成交紀錄。\n價格資料來自 Universalis.app，並會快取 90 分鐘。\n若要重新整理價格，可在滑鼠懸停於道具上時按住 Alt 鍵。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/PriceInsight",
@@ -945,10 +945,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/PriceInsight.png",
     "Punchline": "滑鼠懸停即可查看道具的市場佈告板價格！",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/PriceInsight-v7.30.0.11/PriceInsight.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/PriceInsight-v7.30.0.11/PriceInsight.zip",
-    "Changelog": "- 設定視窗的滑鼠提示改成依字級自動換行，長說明不再拉成一長條（功能不變）",
-    "LastUpdate": 1796846001
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/PriceInsight-v7.30.0.12/PriceInsight.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/PriceInsight-v7.30.0.12/PriceInsight.zip",
+    "Changelog": "- 裝了 TCToolbox 時，查價前先用其他插件剛查過、照本插件規則還夠新的價格，整批都有就不向 Universalis 送請求；按 Alt 重整照舊重新查（設定「先用其他插件剛查過的價格」，預設開）",
+    "LastUpdate": 1797149315
   },
   {
     "Author": "UnknownX",
@@ -1229,7 +1229,7 @@
     "Author": "veyn",
     "Name": "vnavmesh",
     "InternalName": "vnavmesh",
-    "AssemblyVersion": "7.30.0.12",
+    "AssemblyVersion": "7.30.0.13",
     "Description": "自動在世界中移動角色的輔助工具，能巧妙地避開各種障礙物。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/vnavmesh",
@@ -1253,16 +1253,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/vnavmesh.png",
     "Punchline": "自動移動吧！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.12/vnavmesh.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.12/vnavmesh.zip",
-    "Changelog": "- 設定頁的飛行尋路進階選項收進可收合的分組，點標題才展開（功能不變）",
-    "LastUpdate": 1796879529
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.13/vnavmesh.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.13/vnavmesh.zip",
+    "Changelog": "- 導航網格快取讀不進來時，紀錄改寫清楚是「插件更新後格式變了、這一區重建一次」還是「檔案損毀」（功能不變）",
+    "LastUpdate": 1797150187
   },
   {
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.66",
+    "AssemblyVersion": "7.30.0.70",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1289,12 +1289,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- 赤魔道士單體進階模式：新增「近戰距離外魔元快滿時用魔續斬」（預設關）：黑白魔元都到 95 以上又衝不進近戰時先放魔續斬，接下來的詠唱不再讓魔元溢出\n- 治療職業自動循環：新增「選中隊友時，攻擊技改打隊友的目標」（預設關）：輸出目標選擇是手動時，選中隊友不再整段停止輸出",
+    "Changelog": "- 判斷首領戰不再每次配置記憶體，學者／占星術師範圍連段與防護職業打斷只在對應技能上才判斷（行為不變）",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.66/WrathCombo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.66/WrathCombo.zip",
-    "LastUpdate": 1797097462,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.70/WrathCombo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.70/WrathCombo.zip",
+    "LastUpdate": 1797154807,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1406,7 +1406,7 @@
     "Author": "MidoriKami",
     "Name": "DailyDuty",
     "InternalName": "DailyDuty",
-    "AssemblyVersion": "7.30.0.19",
+    "AssemblyVersion": "7.30.0.20",
     "Description": "追蹤各項每日與每週任務的進度，用待辦清單、重置倒數與聊天訊息提醒你還沒做的項目。\n- 追蹤項目：隨機任務、理符任務、怪物通緝令、友好部族任務、老主顧交易、天書奇談、時尚品鑑、仙人微彩與仙人仙彩等\n- 待辦清單與每日／每週重置倒數計時疊在遊戲畫面上；副本收藏品總表列出各副本還缺哪些收藏品\n- 「帶我去」：按一下就傳送並走到對應的 NPC 或告示板前，隨時可取消；可搭配 Lifestream 傳送、vnavmesh 走路\n- 怪物通緝令：可在抵達告示板後自動接取、接近通緝目標後自動開打（兩項都預設關），開打可交給 WrathCombo\n- 指令 /dd 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/DailyDuty",
@@ -1435,16 +1435,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DailyDuty.png",
     "Punchline": "追蹤每日與每週任務進度，提醒還沒做的項目。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DailyDuty-v7.30.0.19/DailyDuty.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DailyDuty-v7.30.0.19/DailyDuty.zip",
-    "Changelog": "- 通緝令討伐輔助：請戰鬥插件開打後，起手詠唱剛結束時不再太早判定失敗\n- 通緝令討伐輔助：自動開打時角色只是沒面向目標，不再一直走近，直接開打",
-    "LastUpdate": 1796914158
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DailyDuty-v7.30.0.20/DailyDuty.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DailyDuty-v7.30.0.20/DailyDuty.zip",
+    "Changelog": "- 設定視窗：打開、關閉或切換分頁時不再卡頓約 0.1 秒（待辦清單與計時器的外觀沒改就不重寫存檔；存下的內容不變）\n- 隨機任務：打開任務搜尋器時不再卡頓約 0.1 秒（清單上色改成只在第一次開啟時掛上，之後開關只切換啟用；上色結果不變）",
+    "LastUpdate": 1797150641
   },
   {
     "Author": "liza, qstxiv, & various contributors",
     "Name": "Questionable",
     "InternalName": "Questionable",
-    "AssemblyVersion": "7.30.0.28",
+    "AssemblyVersion": "7.30.0.29",
     "Description": "自動跑任務的插件：按下開始後依序導航到任務目標，處理對話、互動與戰鬥，隨時可停止。\n- 支援主線與支線任務、部分友好部族任務與採集類任務\n- 需搭配 vnavmesh、Lifestream、TextAdvance，以及一款戰鬥插件（BossModReborn 等）\n- 友好部族日常：一次排多個任務時先做最近的目標，排入的任務全部交完就停下\n- 自動接續（預設關）：沒有任務可做時繼續等下一個任務\n- 走到需要手動處理的步驟會停下並提示，可搭配 NotificationMaster 跳系統通知、TataruPraise 出聲提醒\n- 指令 /qst 開啟任務視窗，/qst start、/qst stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Questionable",
@@ -1468,16 +1468,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Questionable.png",
     "Punchline": "自動導航並完成主線、支線等任務。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.28/Questionable.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.28/Questionable.zip",
-    "Changelog": "- 自動任務趕路時一直偵測到移動超過 30 秒就停下提示，不再無聲卡住\n- 自動任務趕路時自己按方向移動，停手 1 秒後會從原地接著走；接不下去改為停下並在聊天欄提示，不再在遠處跳過找人的步驟",
-    "LastUpdate": 1797097555
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.29/Questionable.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.29/Questionable.zip",
+    "Changelog": "- 任務視窗的季節活動區塊與任務日誌不再每幀產生暫時物件，降低記憶體回收負擔（顯示內容不變）",
+    "LastUpdate": 1797151652
   },
   {
     "Author": "NightmareXIV",
     "Name": "TextAdvance",
     "InternalName": "TextAdvance",
-    "AssemblyVersion": "7.30.0.9",
+    "AssemblyVersion": "7.30.0.10",
     "Description": "跑任務加速插件：\n- 自動跳過任務對話字幕與過場動畫\n- 自動確認任務接取與完成\n- 自動處理委託視窗與相關互動\n- 可整合 Splatoon 標示任務物件、vnavmesh 自動導航至任務目標\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TextAdvance",
@@ -1502,10 +1502,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TextAdvance.png",
     "Punchline": "跑任務加速工具，自動跳過過場動畫",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TextAdvance-v7.30.0.9/TextAdvance.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TextAdvance-v7.30.0.9/TextAdvance.zip",
-    "Changelog": "- 畫面上方的 TextAdvance 狀態列改成只列出例外：全部開著時顯示「全開」，否則只列關掉的功能代號（功能不變）",
-    "LastUpdate": 1796882677
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TextAdvance-v7.30.0.10/TextAdvance.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TextAdvance-v7.30.0.10/TextAdvance.zip",
+    "Changelog": "- 任務目標連線（搭配 Splatoon）不再每一幀新建標記，記憶體不會再越積越多到換區才釋放（畫面不變，改顏色或粗細照樣立即生效）",
+    "LastUpdate": 1797151582
   },
   {
     "Author": "Styr1x, PlusoneChiang",
@@ -1617,7 +1617,7 @@
     "Author": "Ice",
     "Name": "Ice's Cosmic Exploration",
     "InternalName": "ICE",
-    "AssemblyVersion": "7.30.0.101",
+    "AssemblyVersion": "7.30.0.103",
     "Description": "宇宙探索自動化：按下開始後自動接取、執行並回報宇宙探索任務，依你勾選的任務與優先順序進行，隨時可停止。\n- 採集、釣魚、製作任務代為完成：採集需搭配 vnavmesh，釣魚需搭配 AutoHook，製作需搭配 Artisan\n- 任務挑選規則：階級順序、沒金星的優先、取得金星後自動停用；任務表可依金星率、平均耗時等效益欄排序\n- 「全職業研究進度」視窗：一頁看各職業的宇宙工具階段與研究項目進度，可直接換到該職業\n- 自動購買宇宙信用點數商店的道具、轉宇宙好運道；達到指定等級或點數時自動停止\n- 機甲行動只顯示資訊（技能範圍、冷卻、事件時間），不施放技能、不走位、不報名\n- 指令 /ice 開啟主視窗，/ice start、/ice stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ICE",
@@ -1640,10 +1640,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ICE.png",
     "Punchline": "自動接取並完成宇宙探索任務，累積研究進度。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.101/ICE.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.101/ICE.zip",
-    "Changelog": "- 宇宙好運道權重頁開著時不再每幀重新排序（功能不變）\n- ICE 停下時播放提示音改在背景準備，不再讓遊戲頓一下\n- 協助員自動參加已出發時按 ICE 開始，改成等這場打完再接手，不再略過這場機甲行動\n- 停止 ICE 時，一併關閉 ICE 交給 Artisan 的宇宙製作，不再讓 Artisan 自己一直重試",
-    "LastUpdate": 1796913590
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.103/ICE.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.103/ICE.zip",
+    "Changelog": "- 機甲行動技能範圍：涵蓋數字不再每幀重建統計表（畫面與數字不變，降低記憶體配置）",
+    "LastUpdate": 1797152979
   },
   {
     "Author": "Liza Carvelli",
@@ -1714,7 +1714,7 @@
     "Author": "Chalkos",
     "Name": "Marketbuddy",
     "InternalName": "Marketbuddy",
-    "AssemblyVersion": "7.30.0.45",
+    "AssemblyVersion": "7.30.0.46",
     "Description": "市場佈告板上架、改價與下架的操作輔助。每個動作都要你自己按下才開始，不會被遊戲事件或別的插件觸發；補上架、巡檢與多角色重掛預設關閉。\n- 調整價格：一併開啟市場上的標價與交易履歷，點一列就填入比它低 1 Gil 的價格；按住 Ctrl 沿用剪貼簿的價格，按住 Shift 暫時略過\n- 批次重掛與下架：按一下依市場最低價重新定價這位僱員的商品，也可逐一拜訪所有僱員；附異常低價保護，可改參考最近成交價（預設關）\n- 全僱員補上架、背包上架到有空位的僱員（手動開始、預設關）：逐名僱員把你勾選的道具上架，可指定不自動上架的道具\n- 跨世界價格巡檢（手動開始、預設關）：在每個世界按一次掃描，查自己掛售中道具的當地行情；只查價，不改價、不買\n- 多角色重掛（每一輪都要你手動啟動、預設關）需搭配 AutoRetainer；巡檢涵蓋所有角色需搭配 InventoryTools，換世界需搭配 Lifestream\n- 指令 /mbuddy 開啟設定視窗，/mbuddy survey 開啟巡檢視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Marketbuddy",
@@ -1739,10 +1739,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Marketbuddy.png",
     "Punchline": "市場佈告板上架、改價、下架與比價的操作輔助。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.45/Marketbuddy.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.45/Marketbuddy.zip",
-    "Changelog": "- 多角色重掛被登出或斷線中止時，還沒輪到的角色也列進「只重跑跳過的」，下次登入在聊天欄提示還剩幾個角色沒做（不會自動開始）\n- 批次上架、背包上架巡迴與快速上架不再挑遊戲不讓上架的道具（投影過、精煉度不是 0%、耐久度不滿），面板顯示不讓上架幾件",
-    "LastUpdate": 1796914023
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.46/Marketbuddy.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.46/Marketbuddy.zip",
+    "Changelog": "- 以最近成交價定價時，裝了 TCToolbox 就先用其他插件 30 分鐘內對同一個世界查過的行情，整批都有就不向 Universalis 送請求（定價方式不變；設定「先用其他插件剛查過的行情」，預設開）",
+    "LastUpdate": 1797149322
   },
   {
     "Author": "Faye",
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.68",
+    "AssemblyVersion": "7.30.0.70",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.68/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.68/TCToolbox.zip",
-    "Changelog": "- 前線戰績：中途加入的紛爭前線不再標成「從開場起」，全程在場卻漏收開場資料時也不再標成「中途開始」；沒收到勝利分數時改顯示這張圖平常的勝利分數並標「（預設）」",
-    "LastUpdate": 1797086239
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.70/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.70/TCToolbox.zip",
+    "Changelog": "- 主視窗：開著模組清單時不再每一幀配置大量記憶體（外觀與操作不變）；角色設定單向同步的設定表同樣不再每幀配置",
+    "LastUpdate": 1797151576
   },
   {
     "Author": "daemitus, MidoriKami",
@@ -1857,7 +1857,7 @@
     "Author": "alydev",
     "Name": "GatheringPathRenderer",
     "InternalName": "GatheringPathRenderer",
-    "AssemblyVersion": "7.30.0.28",
+    "AssemblyVersion": "7.30.0.29",
     "Description": "[Questionable 開發用插件]：使用 Pictomancy 繪製採集點路徑，供路徑資料編輯者使用。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Questionable",
@@ -1878,10 +1878,10 @@
     "LoadPriority": 0,
     "Punchline": "[Questionable 開發用] 繪製採集路徑點",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.28/GatheringPathRenderer.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.28/GatheringPathRenderer.zip",
-    "LastUpdate": 1797097555,
-    "Changelog": "- 自動任務趕路時一直偵測到移動超過 30 秒就停下提示，不再無聲卡住\n- 自動任務趕路時自己按方向移動，停手 1 秒後會從原地接著走；接不下去改為停下並在聊天欄提示，不再在遠處跳過找人的步驟"
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.29/GatheringPathRenderer.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.29/GatheringPathRenderer.zip",
+    "LastUpdate": 1797151652,
+    "Changelog": "- 任務視窗的季節活動區塊與任務日誌不再每幀產生暫時物件，降低記憶體回收負擔（顯示內容不變）"
   },
   {
     "Author": "WildWolf",
@@ -2174,7 +2174,7 @@
     "Author": "MidoriKami",
     "Name": "Mappy",
     "InternalName": "Mappy",
-    "AssemblyVersion": "7.30.0.16",
+    "AssemblyVersion": "7.30.0.17",
     "Description": "以獨立視窗取代遊戲內建的地圖，按地圖鍵開啟的就是它。輸入 /mappy 開啟設定。\n\n- 地圖視窗可縮放、鎖定、淡出，每種圖示可個別設定是否顯示、大小與顏色\n- 搜尋地圖、乙太之光與興趣點；任務、F.A.T.E.、旗標紀錄各有清單視窗，點一下就置中地圖\n- 好友與公會成員分色顯示；新月島與博茲雅的緊急遭遇戰顯示階段、剩餘時間與參加人數\n- 右鍵「移動到這裡」、點都市傳送網標記傳送（需搭配 Lifestream）\n- 在地圖上畫出 vnavmesh 正在走的路線（需搭配 vnavmesh）\n- 其他插件可以把標記與路線畫到這張地圖上\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Mappy",
@@ -2197,16 +2197,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Mappy.png",
     "Punchline": "取代遊戲內建地圖，可自訂圖示並加上搜尋與清單。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.16/Mappy.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.16/Mappy.zip",
-    "LastUpdate": 1797008635,
-    "Changelog": "- 深色地圖的藍灰水面只畫在主城、野外、住宅區與無名島，迷宮挑戰、討伐戰、大型任務、深層迷宮等副本不再被塗成水；設定「外觀 → 地圖風格」新增「把海、湖、河畫成藍灰」開關（預設開）\n- 深色地圖把海、湖、河畫成藍灰：參考官方地圖的綠色水面自動辨識，水裡較亮的是淺水與海底高處；導航網格地形裡走得到（游得到）的水比走不到的水面亮"
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.17/Mappy.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.17/Mappy.zip",
+    "LastUpdate": 1797151553,
+    "Changelog": "- 設定「圖示設定」分頁開著時不再每一幀重新排序整份圖示清單（顯示的順序與內容不變）"
   },
   {
     "Author": "MidoriKami",
     "Name": "SortaKinda",
     "InternalName": "SortaKinda",
-    "AssemblyVersion": "7.30.0.12",
+    "AssemblyVersion": "7.30.0.13",
     "Description": "依照你的需求整理物品欄，並維持指定的排序方式。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SortaKinda",
@@ -2230,10 +2230,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SortaKinda.png",
     "Punchline": "全面自訂物品欄排序方式。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.12/SortaKinda.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.12/SortaKinda.zip",
-    "LastUpdate": 1796880589,
-    "Changelog": "- 規則說明框的售價範圍改用 Gil 表示\n- 規則清單的「未排序」列不再畫出永遠按不下去的移動、刪除與設定按鈕（功能不變）\n- 沒登入時打開設定會在聊天欄提示先登入（之前按了沒有任何反應）"
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.13/SortaKinda.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.13/SortaKinda.zip",
+    "LastUpdate": 1797153760,
+    "Changelog": "- 自動整理背包時不再每次配置大量暫存記憶體（整理結果不變）"
   },
   {
     "Author": "Ice",

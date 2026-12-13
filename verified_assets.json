@@ -31,12 +31,12 @@
     "version": "7.30.0.34",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/864080875": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.43/AutoRetainer.zip",
-    "digest": "sha256:61378b63478a8e0e5c8260f08d6a9b014fb71e84a84429ee853996697f47aebe",
-    "size": 2023868,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873969058": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.47/AutoRetainer.zip",
+    "digest": "sha256:23c6f183152f168fd2782a0f219fa1b5d52e433192bf3fffab1ab840edb5751c",
+    "size": 2024552,
     "name": "AutoRetainer",
-    "version": "7.30.0.43",
+    "version": "7.30.0.47",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856859376": {
@@ -55,12 +55,12 @@
     "version": "7.30.0.6",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/871117853": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.140/BossModReborn.zip",
-    "digest": "sha256:01f084992258a9e8db297545da122b8a0ae1309f18ae22b786bc1eaa07d236e2",
-    "size": 10871878,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873874821": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.145/BossModReborn.zip",
+    "digest": "sha256:0068a66f4510b01a7e6cc7faee56bfe3528d6c68a97da472b926111f781d62a7",
+    "size": 10887470,
     "name": "BossModReborn",
-    "version": "7.30.0.140",
+    "version": "7.30.0.145",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999156": {
@@ -207,12 +207,12 @@
     "version": "7.30.0.4",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999227": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/PriceInsight-v7.30.0.11/PriceInsight.zip",
-    "digest": "sha256:a651a4dc0992ae0cef1e41b11f1916e887b44534050e9762e787e226cf37b2c4",
-    "size": 638316,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873684891": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/PriceInsight-v7.30.0.12/PriceInsight.zip",
+    "digest": "sha256:6e4ed7059ac3f78dce3f4ddd3e8bfdb89c32abd0728d5dcceea3658c30bc097c",
+    "size": 645075,
     "name": "PriceInsight",
-    "version": "7.30.0.11",
+    "version": "7.30.0.12",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999237": {
@@ -279,20 +279,20 @@
     "version": "7.30.0.11",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858786340": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.12/vnavmesh.zip",
-    "digest": "sha256:524b8c2409e5d2db06c0dbddd8e01d1a7cba2de387520da1bc62b52f4c259a68",
-    "size": 629444,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873731682": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.13/vnavmesh.zip",
+    "digest": "sha256:5dd1684706caa10dd24ba076d9e8ce6dff31f4547e0243ca7b44d1a02280f158",
+    "size": 629565,
     "name": "vnavmesh",
-    "version": "7.30.0.12",
+    "version": "7.30.0.13",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/871137619": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.66/WrathCombo.zip",
-    "digest": "sha256:a254c10596acb104c06de38b88c3f75e698db01569bba7c7d782012154aac246",
-    "size": 1475356,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873968582": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.70/WrathCombo.zip",
+    "digest": "sha256:a8106d57c4b911e8641e74f9e6eb6fc3d572712fd8192c89a2468adc0ab2267a",
+    "size": 1480813,
     "name": "WrathCombo",
-    "version": "7.30.0.66",
+    "version": "7.30.0.70",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735639": {
@@ -319,28 +319,28 @@
     "version": "7.30.0.3",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/860849124": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DailyDuty-v7.30.0.19/DailyDuty.zip",
-    "digest": "sha256:a9326f0f9d95abe05e765b65acd504dad6a3d6cf0f65d3747fc67ffedf8fbbec",
-    "size": 1408338,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873756796": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DailyDuty-v7.30.0.20/DailyDuty.zip",
+    "digest": "sha256:742fa75a35dd67891edaf0995a63ffe34a4851d184c9c74c74dae9414648670d",
+    "size": 1409793,
     "name": "DailyDuty",
-    "version": "7.30.0.19",
+    "version": "7.30.0.20",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/871137928": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.28/Questionable.zip",
-    "digest": "sha256:ac3e1afbb689deb3860121de247272bf135b09330e17d6100c2254b8c4708f40",
-    "size": 2364279,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873801839": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.29/Questionable.zip",
+    "digest": "sha256:6ae96802582292d1deee3378518345388b77359cf235e9ae2749cd51b4822208",
+    "size": 2365236,
     "name": "Questionable",
-    "version": "7.30.0.28",
+    "version": "7.30.0.29",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858949480": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TextAdvance-v7.30.0.9/TextAdvance.zip",
-    "digest": "sha256:238cc48ec6e04dd83b1e361a4123f02d6449d58239a46576adb381fd75685b74",
-    "size": 547602,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873801678": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TextAdvance-v7.30.0.10/TextAdvance.zip",
+    "digest": "sha256:97675b131f54a4b1e09b0bb364d6c7f921729002228dc8807256fec0bade9efe",
+    "size": 548213,
     "name": "TextAdvance",
-    "version": "7.30.0.9",
+    "version": "7.30.0.10",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858846629": {
@@ -367,12 +367,12 @@
     "version": "7.30.0.10",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/860806335": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.101/ICE.zip",
-    "digest": "sha256:3fa907b4ffc94ffe35a7ab619bb3e42bc93e4b7a51400cce12e413028ba9ae01",
-    "size": 2825676,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873873592": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.103/ICE.zip",
+    "digest": "sha256:572469a8826d2089ad219ff74fe7732e6d4d503d0e6521d7b126dac72d5df8d3",
+    "size": 2827657,
     "name": "ICE",
-    "version": "7.30.0.101",
+    "version": "7.30.0.103",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840707037": {
@@ -391,12 +391,12 @@
     "version": "7.30.0.2",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/860834994": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.45/Marketbuddy.zip",
-    "digest": "sha256:ee3fbf794ff0fde0f6712cf3896da85266133b98e66b087a99ce39fdf64274c2",
-    "size": 714944,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873684707": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.46/Marketbuddy.zip",
+    "digest": "sha256:87c99084f123d65a3c61472756854d270190b19c5e221ade8aca77d178f796c9",
+    "size": 720398,
     "name": "Marketbuddy",
-    "version": "7.30.0.45",
+    "version": "7.30.0.46",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856838004": {
@@ -407,12 +407,12 @@
     "version": "7.30.0.9",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/870463593": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.68/TCToolbox.zip",
-    "digest": "sha256:942fc09b47506465937e96e911eda04fb95525162e2ad69bfdc78e3fca51ed82",
-    "size": 2238933,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873801669": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.70/TCToolbox.zip",
+    "digest": "sha256:d596a9dd183b9a0a1848f28a119f2d65c0e547e8514022f29694868b358269b9",
+    "size": 2242049,
     "name": "TCToolbox",
-    "version": "7.30.0.68",
+    "version": "7.30.0.70",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613715": {
@@ -423,12 +423,12 @@
     "version": "7.30.0.2",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/871137932": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.28/GatheringPathRenderer.zip",
-    "digest": "sha256:f90464b5eadd7c9fd3ba0c1906d5815c85c7c5c9edd846cba2a121ad9cacabe9",
-    "size": 1234169,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873801841": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.29/GatheringPathRenderer.zip",
+    "digest": "sha256:ee59c627fc4e7b9566486f3b1732850a4b972433724a83cf7a2ae38a021e4413",
+    "size": 1234171,
     "name": "GatheringPathRenderer",
-    "version": "7.30.0.28",
+    "version": "7.30.0.29",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/864572164": {
@@ -503,20 +503,20 @@
     "version": "7.30.0.3",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/866349786": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.16/Mappy.zip",
-    "digest": "sha256:986e4d42a504fc050f43a96da48416a400a7ec3c2a31da57c041d61d51bb7c9a",
-    "size": 413648,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873801756": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.17/Mappy.zip",
+    "digest": "sha256:f5c9226f4cf623493b2b0c2358332ab1ccb682d0b91d5e58b76c4f518fca08ab",
+    "size": 414097,
     "name": "Mappy",
-    "version": "7.30.0.16",
+    "version": "7.30.0.17",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858846780": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.12/SortaKinda.zip",
-    "digest": "sha256:a4877a2a2472849b7e31a493d61cca3a214564a94c43b2819f9a51067f33ccd9",
-    "size": 1168958,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/873910622": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.13/SortaKinda.zip",
+    "digest": "sha256:767c8c3113ca16a0ee431615cb43873a84b178883feb91f7b6dec8cdee86de27",
+    "size": 1168788,
     "name": "SortaKinda",
-    "version": "7.30.0.12",
+    "version": "7.30.0.13",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840673955": {
