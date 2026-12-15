@@ -55,12 +55,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/884038493": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.158/BossModReborn.zip",
-    "digest": "sha256:601ff45c3199547e304ec5d88e3497ea37d025fe0343f9e03c64e9ffc7914e23",
-    "size": 11101477,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/885293883": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.161/BossModReborn.zip",
+    "digest": "sha256:6d4b4dd2d84c7b05628b9d4b7bb3af397ccb588bb48ad01f12175be4a75e2c43",
+    "size": 11111513,
     "name": "BossModReborn",
-    "version": "7.30.0.158",
+    "version": "7.30.0.161",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883780643": {
@@ -287,12 +287,12 @@
     "version": "7.30.0.16",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883776944": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.73/WrathCombo.zip",
-    "digest": "sha256:73bc197733b1401647b6c80a7d87a1e33314a7b7e153d73a9c29488fc3f6cbca",
-    "size": 1480052,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/885369747": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.76/WrathCombo.zip",
+    "digest": "sha256:7a74637f2334f33572b69382eff1e9a7af3ab4afe170632d7be73f92ca9eb877",
+    "size": 1498605,
     "name": "WrathCombo",
-    "version": "7.30.0.73",
+    "version": "7.30.0.76",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883785079": {
