@@ -214,9 +214,9 @@ def main():
     print(summary)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as out:
-            out.write('## TC API13 sync\\n\\n' + summary + '\\n\\n')
+            out.write('## TC API13 sync\n\n' + summary + '\n\n')
             for name, error in errors.items():
-                out.write(f'- {name}: {error}\\n')
+                out.write(f'- {name}: {error}\n')
     if errors and os.environ.get('GITHUB_ACTIONS') == 'true':
         print(f'::error title=TC plugin sync::{len(errors)} plugin(s) failed verification; see sync_report.json')
     return bool(errors)
