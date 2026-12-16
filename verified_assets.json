@@ -55,12 +55,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/885293883": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.161/BossModReborn.zip",
-    "digest": "sha256:6d4b4dd2d84c7b05628b9d4b7bb3af397ccb588bb48ad01f12175be4a75e2c43",
-    "size": 11111513,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/888155653": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.163/BossModReborn.zip",
+    "digest": "sha256:5d97544f628bf2345df2682d3a6bbd74da972e305b7e6c28e2c15eae5165f903",
+    "size": 11126180,
     "name": "BossModReborn",
-    "version": "7.30.0.161",
+    "version": "7.30.0.163",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883780643": {
@@ -287,12 +287,12 @@
     "version": "7.30.0.16",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/885369747": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.76/WrathCombo.zip",
-    "digest": "sha256:7a74637f2334f33572b69382eff1e9a7af3ab4afe170632d7be73f92ca9eb877",
-    "size": 1498605,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/888174724": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.77/WrathCombo.zip",
+    "digest": "sha256:55280ccc0dc721517be2a3aecba45c4febcaafcd0c274acb9e51d16eec5dad28",
+    "size": 1505240,
     "name": "WrathCombo",
-    "version": "7.30.0.76",
+    "version": "7.30.0.77",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883785079": {
@@ -407,12 +407,12 @@
     "version": "7.30.0.11",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883786368": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.76/TCToolbox.zip",
-    "digest": "sha256:78ffd7cb33d071c5e48a823645b39cbf690d086398618e59d92f9bee9a185b5e",
-    "size": 2250150,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/888112972": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.77/TCToolbox.zip",
+    "digest": "sha256:fa20f245604dc78816fc47a740c773aedfa1f414d59f14ad18fe408cc0754d15",
+    "size": 2254639,
     "name": "TCToolbox",
-    "version": "7.30.0.76",
+    "version": "7.30.0.77",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883786751": {
