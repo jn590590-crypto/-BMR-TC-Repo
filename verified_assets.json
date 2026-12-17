@@ -71,12 +71,12 @@
     "version": "7.30.0.5",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890160030": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.24/ChatTwo.zip",
-    "digest": "sha256:943e1724f23bb6cd35f27a991a852c6ad965ac0cf26b114552889a0e1276a0ff",
-    "size": 3642108,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/896238921": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.25/ChatTwo.zip",
+    "digest": "sha256:4ba1fc1b1bec1e249f186c310d0471ed2b7701d8c5da4b2d6faf437c3486a108",
+    "size": 3643372,
     "name": "ChatTwo",
-    "version": "7.30.0.24",
+    "version": "7.30.0.25",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883784307": {
