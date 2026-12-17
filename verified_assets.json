@@ -351,12 +351,12 @@
     "version": "7.30.0.9",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890160387": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.24/IINACT.zip",
-    "digest": "sha256:c04db3bdf9bc62c252ccf60fef2118105696860cf03e9db693c79760e8b75712",
-    "size": 3635336,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/893834664": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.25/IINACT.zip",
+    "digest": "sha256:da9787ef456e3b7fd2d86890f212a877e0cae473c622b822b72aeb661f24c05b",
+    "size": 3636792,
     "name": "IINACT",
-    "version": "7.30.0.24",
+    "version": "7.30.0.25",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883774477": {
