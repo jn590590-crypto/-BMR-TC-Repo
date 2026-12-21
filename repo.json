@@ -153,7 +153,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.52",
+    "AssemblyVersion": "7.30.0.53",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.52/AutoRetainer.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.52/AutoRetainer.zip",
-    "Changelog": "- 內部整理：稀有品繳交循環挑僱員的兩個迴圈收成一個（功能不變）\n- 內部整理：塔塔露誇獎橋接的 Praise／Speak 呼叫收成一支（功能不變）\n- 內部整理：稀有品繳交循環換角時「找不到角色資料就停下」收成一支（功能不變）\n- 內部整理：僱員附加資料的鍵字串快取收成一份（功能不變）",
-    "LastUpdate": 1797421765,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.53/AutoRetainer.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.53/AutoRetainer.zip",
+    "Changelog": "- 內部：傳喚鈴往前走仍走不到而停下時，log 說明改成實際做法（門檻內直接互動，超出先走回門檻內）\n- 傳喚鈴：往前走仍走不到而停下時，聊天欄提示改成實際做法（在固定距離內就直接使用，超出的話先走回固定距離內）\n- 傳喚鈴：往前走仍走不到而停下時，若已離鈴超過固定距離門檻，會先轉向鈴走回門檻內，不再讓後面的步驟卡到 20 秒逾時；走近用的鎖定在停下時解除\n- 傳喚鈴：站在固定距離門檻邊緣、遊戲判定太遠時，先往前走幾步再使用，不再原地連按到角色被排除",
+    "LastUpdate": 1797852171,
     "CategoryTags": [
       "Inventory"
     ]
@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.170",
+    "AssemblyVersion": "7.30.0.171",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.170/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.170/BossModReborn.zip",
-    "Changelog": "- 阿卡狄亞登天鬥技場 輕量級3：金臂鉤連擊的兩段標示改在實際命中時間",
-    "LastUpdate": 1797441094,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.171/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.171/BossModReborn.zip",
+    "Changelog": "- 歐米茄時空狹縫 阿爾法幻境3 歐米茄：打阿爾法幻境4 的歐米茄F 時不再多啟動一個阿爾法幻境3 的模組\n- 極 火龍狩獵戰 火龍：補上烈焰吐息散開、火焰反衝、尾部碎擊、掀地、廣域衝擊波的範圍標示\n- 真 濕婆殲滅戰 濕婆：冰面提示不再把凝凍（狀態 905）當成冰面\n- 極 紅寶石武器破壞作戰 紅寶石武器：新增完整模組，標出凶鳥衝、紅寶石能量球、地面液化、魔導隕石躲彗星、消極視線、誘導射線等，消極人格階段標出不能打的幻影\n- 極 濕婆殲滅戰 濕婆：新增完整模組，標出冰印劍分攤、冰雪亂舞、雪崩、鑽石星塵、絕對零度、極樂冰柱擊退，冰面時提示不要移動\n- 多個首領：四個招式的危險時機改成對上實機量測的命中時間\n- Boss Mod：Origenics 第一首領施放毒液飛散時，自動迴避不再走進危險半場",
+    "LastUpdate": 1797852231,
     "CategoryTags": [
       "Jobs"
     ]
@@ -468,7 +468,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "GatherBuddy Reborn",
     "InternalName": "GatherbuddyReborn",
-    "AssemblyVersion": "7.30.0.42",
+    "AssemblyVersion": "7.30.0.43",
     "Description": "採集與釣魚的助手：用物品名稱找出採集點與釣場，追蹤限時採集點的出現時間與天氣，並可自動採集。\n- 自動採集（啟用後才開始）：依清單自動導航、採集並收滿指定數量，途中可自動精選、精製魔晶石與修理；需搭配 vnavmesh，跨區移動可搭配 Lifestream，釣魚可搭配 AutoHook\n- 自動採集清單：可從 TeamCraft 匯入，其他插件也能把缺的素材加進來（例如 Artisan）；限時採集點的道具會顯示預估還要多久才採得完\n- 提醒與採集視窗：依採集點出現時間與天氣提醒，可自訂多組採集清單快速切換\n- 釣魚計時器、刺魚輔助工具、釣魚紀錄與統計\n- 指令 /gbr 開啟主視窗，/gather <物品名稱> 標出最近的採集點並傳送過去\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/GatherbuddyReborn",
@@ -498,10 +498,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GatherbuddyReborn.png",
     "Punchline": "查詢採集點與釣場，並可自動導航採集。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.42/GatherbuddyReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.42/GatherbuddyReborn.zip",
-    "Changelog": "- 內部整理：釣魚與刺魚交棒的記錄檔與殘留 preset 重試清理收成一份（功能不變）\n- 內部整理：釣魚與刺魚交棒的暫用 preset 收尾收成一份（功能不變）",
-    "LastUpdate": 1797420593
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.43/GatherbuddyReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.43/GatherbuddyReborn.zip",
+    "Changelog": "- 自動採集清單：同一道具同時是採集物與魚時，存檔不再因重複鍵而失敗",
+    "LastUpdate": 1797852119
   },
   {
     "Author": "img02",
@@ -679,7 +679,7 @@
     "Author": "NightmareXIV",
     "Name": "Lifestream",
     "InternalName": "Lifestream",
-    "AssemblyVersion": "7.30.0.31",
+    "AssemblyVersion": "7.30.0.32",
     "Description": "用 /li 指令、傳送面板或地圖，快速前往其他世界、城內乙太之晶與住宅。\n- 跨界傳送：/li <世界名稱> 前往其他世界或資料中心；/li 不帶參數會回到自己原本的世界\n- 城內乙太之晶：/li <目的地>，或直接點區域地圖上的城內乙太之晶標記\n- 快捷目的地：市場佈告板、個人房屋、公會房屋、公寓、旅店、大國防聯軍、無人島、新月島、渴望灣與行星法恩娜等\n- 傳送面板與收藏視窗（/li panel）：搜尋、收藏與備註傳送點；乙太之光可設定自訂落點，抵達後自動走過去（需搭配 vnavmesh）\n- 地址簿、自訂指令別名、經好友名單前往好友的房屋（/li friend <好友名字>）\n- /li stop 中止目前所有傳送與移動\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Lifestream",
@@ -706,10 +706,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Lifestream.png",
     "Punchline": "用指令或面板快速前往其他世界、城內乙太之晶與住宅。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.31/Lifestream.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.31/Lifestream.zip",
-    "Changelog": "- 內部整理：傳送面板三處「已抵達」判斷收成一份（功能不變）\n- 內部整理：乙太網路線最後「互動→選單→選目的地」四步收成一份（功能不變）\n- 內部整理：乙太之光顯示名稱的查表寫法收成一份（功能不變）\n- 內部整理：IPC 傳送到公會房屋／個人房屋／公寓的三份本體收成一份（功能不變）",
-    "LastUpdate": 1797421772
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.32/Lifestream.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.32/Lifestream.zip",
+    "Changelog": "- 傳送詠唱被打斷時不再卡住任務鏈：詠唱結束後 5 秒仍沒進入讀取畫面，就中止並在聊天欄提示",
+    "LastUpdate": 1797852135
   },
   {
     "Author": "apetih",
@@ -988,7 +988,7 @@
     "Author": "Taurenkey, Kagekazu",
     "Name": "Saucy",
     "InternalName": "Saucy",
-    "AssemblyVersion": "7.30.0.26",
+    "AssemblyVersion": "7.30.0.27",
     "Description": "金碟遊樂園多款小遊戲的自動化與輔助。\n- 九宮幻卡：自動對戰、出牌與重賽，追蹤缺卡與 NPC 解鎖狀態，可自動出售重複的卡片\n- 仙人微彩自動翻格並選出最佳的線；仙人仙彩自動填入號碼，扣款確認仍由你自己按\n- G.A.T.E.：暴風倖存者、空軍裝甲駕駛員、搶救小雛鳥大作戰等小遊戲自動化，可依時段走去報名（各有開關）\n- 金碟遊樂園導航：選擇活動地點自動前往；需搭配 vnavmesh，沒裝時改在地圖上標出目的地\n- 金碟幣收益統計；/saucy stop 一次停下所有自動化\n- 指令 /saucy 開啟主視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Saucy",
@@ -1010,10 +1010,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Saucy.png",
     "Punchline": "自動化金碟遊樂園的小遊戲與九宮幻卡。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.26/Saucy.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.26/Saucy.zip",
-    "Changelog": "- 內部整理：仙人仙彩／仙人微彩站定接手的「忙碌旗標」收成一份（功能不變）\n- 內部整理：設定頁「編輯結束才存檔」15 處收成一個共用方法（功能不變）\n- 內部整理：仙人仙彩停自己的靠近路徑改用共用的 ReleaseOwnPath（功能不變）\n- 內部整理：仙人仙彩購買確認框的樣板建構收進共用樣板（功能不變）",
-    "LastUpdate": 1797421759,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.27/Saucy.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.27/Saucy.zip",
+    "Changelog": "- 九宮幻卡：放開卡後馬上又拿起、這次在你的回合放開（沒出牌）時，不再因對手剛出的牌誤判成你出了牌而讓自動出牌多等 15 秒\n- 九宮幻卡：對手回合拿起卡、拖著等到輪到你才放開（沒出牌）時，不再誤判成你出了牌而讓自動出牌多等 15 秒\n- 九宮幻卡：對手回合拖了快捷列或背包、放開後對手剛好出牌時，不再誤判成你出了牌而讓自動出牌多等 15 秒\n- 九宮幻卡：你自己用滑鼠拖卡（或點一下拿起卡）時自動出牌會先暫停，放開後依目前盤面再判斷，避免遊戲崩潰",
+    "LastUpdate": 1797852147,
     "CategoryTags": [
       "Minigames"
     ]
@@ -1549,7 +1549,7 @@
     "Author": "Usagi, PlusoneChiang",
     "Name": "IINACT",
     "InternalName": "IINACT",
-    "AssemblyVersion": "7.30.0.25",
+    "AssemblyVersion": "7.30.0.26",
     "Description": "在遊戲內執行 FFXIV_ACT_Plugin 解析戰鬥數據，並提供相容 ACT／OverlayPlugin 的 WebSocket 服務給疊加層與紀錄工具使用，不需要另外安裝 ACT。\n- 本身不顯示疊加層；要在遊戲內顯示，需搭配 Crossingway\n- 戰鬥紀錄檔與 FFLogs Uploader 相容，可設定自動刪除舊紀錄\n- 網路資料只讀取，不修改、不送出\n- 對應台服的封包格式，cactbot 疊加層使用繁體中文語系\n- 解析元件會自動下載，只安裝已知版本\n- 輸入 /iinact 開啟主視窗，/endenc 結束目前的戰鬥\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/IINACT",
@@ -1574,10 +1574,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/IINACT.png",
     "Punchline": "免 ACT 的戰鬥數據解析插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.25/IINACT.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.25/IINACT.zip",
-    "Changelog": "- 疊加層連線：訊息被切成幾段收到時不再變成亂碼被丟掉或被斷線，連線請求被切開時也能正常連上",
-    "LastUpdate": 1797478902
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.26/IINACT.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/IINACT-v7.30.0.26/IINACT.zip",
+    "Changelog": "- 疊加層連線：短時間內連續幾條新連線建立失敗時，不再誤判成伺服器壞掉而停止接受連線\n- 疊加層連線：恢復接受新連線一直失敗時，一定會在幾次內停下並顯示在設定頁，不再於背景無聲重試",
+    "LastUpdate": 1797852174
   },
   {
     "Author": "Ice",
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.79",
+    "AssemblyVersion": "7.30.0.80",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.79/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.79/TCToolbox.zip",
-    "Changelog": "- 內部整理：主視窗列上「［設定］」與分頁小標籤的按鈕樣式收成一份（功能不變）\n- 內部整理：讀 ffxivgame.ver 的程式收成一份（功能不變）\n- 內部整理：「按第一次武裝、五秒內再按才送出」的按鈕狀態收成一份（功能不變）\n- 內部整理：狩獵列車與任務步驟 Mappy 模組的區域名稱快取查表收成一份（功能不變）\n- 內部整理：「乙太之光解鎖了沒、SubIndex 多少」的查詢收成一份（功能不變）\n- 內部整理：風脈泉追蹤與老主顧總覽的 Mappy 狀態列、圖示編號設定收成一份（功能不變）\n- 內部整理：IPC「呼叫一次、失敗記錄並回 false」的包裝收成一份（功能不變）\n- 內部整理：背包／鞍囊／僱員道具頁的容器清單收成一份（功能不變）",
-    "LastUpdate": 1797420602
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.80/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.80/TCToolbox.zip",
+    "Changelog": "- 僱員換裝：遊戲不明原因拒絕給僱員穿脫或拿出時整批停下，並把兵裝庫拿出來的裝備放回原位；任務搜尋器排到副本時不開始、套用中暫停",
+    "LastUpdate": 1797852129
   },
   {
     "Author": "daemitus, MidoriKami",
@@ -1887,7 +1887,7 @@
     "Author": "WildWolf",
     "Name": "MonsterDex",
     "InternalName": "DeepDungeonDex",
-    "AssemblyVersion": "7.30.0.10",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "即時顯示深層迷宮魔物的仇恨類型、威脅程度、狀態弱點及重要機制概覽。\n威脅程度主要供單人攻略參考，資料來自社群蒐集；原名 DeepDungeonDex。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/MonsterDex",
@@ -1914,10 +1914,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DeepDungeonDex.png",
     "Punchline": "即時顯示深層迷宮魔物資料。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonDex-v7.30.0.10/DeepDungeonDex.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonDex-v7.30.0.10/DeepDungeonDex.zip",
-    "LastUpdate": 1797317173,
-    "Changelog": "- 重新整理發布，相依函式庫對齊到最新（功能不變）"
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonDex-v7.30.0.11/DeepDungeonDex.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonDex-v7.30.0.11/DeepDungeonDex.zip",
+    "LastUpdate": 1797852137,
+    "Changelog": "- 怪物資訊：換目標那一幀備註不再空白或顯示上一隻的內容"
   },
   {
     "Author": "d87",
