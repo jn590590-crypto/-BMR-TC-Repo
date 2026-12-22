@@ -55,12 +55,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/915504490": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.171/BossModReborn.zip",
-    "digest": "sha256:41d2d9af03cd70ea017b92042ed8da026efbee471b306969751580faccece153",
-    "size": 11160365,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/918107606": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.172/BossModReborn.zip",
+    "digest": "sha256:8b993163c6ed1d3bedd86bf0ec9edc19fa2d7a96c2e2e6e4554dad508e39f16d",
+    "size": 11162357,
     "name": "BossModReborn",
-    "version": "7.30.0.171",
+    "version": "7.30.0.172",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883780643": {
@@ -71,12 +71,12 @@
     "version": "7.30.0.5",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/896238921": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.25/ChatTwo.zip",
-    "digest": "sha256:4ba1fc1b1bec1e249f186c310d0471ed2b7701d8c5da4b2d6faf437c3486a108",
-    "size": 3643372,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/918106928": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.26/ChatTwo.zip",
+    "digest": "sha256:a23d84032896c24eff22bd594d7beec9c632e25ee4df644677feb3fd748059ac",
+    "size": 3643494,
     "name": "ChatTwo",
-    "version": "7.30.0.25",
+    "version": "7.30.0.26",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883784307": {
@@ -279,12 +279,12 @@
     "version": "7.30.0.16",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890296642": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.17/vnavmesh.zip",
-    "digest": "sha256:098f3c02750261d0d53bf8f6b56895ff7530e7775720774ffbcf8c9a416917cb",
-    "size": 628747,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/918106817": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.18/vnavmesh.zip",
+    "digest": "sha256:ee5ad16e17da497eb9cabfb957a6e46d279e6ee00cdb8f518c83ff1d725d5c48",
+    "size": 655812,
     "name": "vnavmesh",
-    "version": "7.30.0.17",
+    "version": "7.30.0.18",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/891430739": {

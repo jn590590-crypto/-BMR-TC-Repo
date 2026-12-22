@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.171",
+    "AssemblyVersion": "7.30.0.172",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.171/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.171/BossModReborn.zip",
-    "Changelog": "- 歐米茄時空狹縫 阿爾法幻境3 歐米茄：打阿爾法幻境4 的歐米茄F 時不再多啟動一個阿爾法幻境3 的模組\n- 極 火龍狩獵戰 火龍：補上烈焰吐息散開、火焰反衝、尾部碎擊、掀地、廣域衝擊波的範圍標示\n- 真 濕婆殲滅戰 濕婆：冰面提示不再把凝凍（狀態 905）當成冰面\n- 極 紅寶石武器破壞作戰 紅寶石武器：新增完整模組，標出凶鳥衝、紅寶石能量球、地面液化、魔導隕石躲彗星、消極視線、誘導射線等，消極人格階段標出不能打的幻影\n- 極 濕婆殲滅戰 濕婆：新增完整模組，標出冰印劍分攤、冰雪亂舞、雪崩、鑽石星塵、絕對零度、極樂冰柱擊退，冰面時提示不要移動\n- 多個首領：四個招式的危險時機改成對上實機量測的命中時間\n- Boss Mod：Origenics 第一首領施放毒液飛散時，自動迴避不再走進危險半場",
-    "LastUpdate": 1797852231,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.172/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.172/BossModReborn.zip",
+    "Changelog": "- 騷亂坑道銅鈴銅山（困難）百臂主腦巨人：新增模組，場地是依地形推的近似範圍（S 形棧橋），標出黑暗大火焰、炸彈自爆、撐岩巨人的超壓斧與首領順劈",
+    "LastUpdate": 1797890470,
     "CategoryTags": [
       "Jobs"
     ]
@@ -326,7 +326,7 @@
     "Author": "Infi, Anna",
     "Name": "Chat 2",
     "InternalName": "ChatTwo",
-    "AssemblyVersion": "7.30.0.25",
+    "AssemblyVersion": "7.30.0.26",
     "Description": "Chat 2 完整重寫遊戲內建的聊天視窗，分頁、過濾與外觀都能自訂。\n- 分頁數量不限，可讓分頁固定發送到指定頻道，並顯示未讀訊息數\n- 每個分頁可自訂訊息過濾條件；頻道顏色與字型大小可調整\n- 聊天記錄存在本機，可在聊天歷史視窗依日期、頻道與關鍵字搜尋\n- 右鍵玩家名字可傳送好友申請、加入到黑名單\n- 表情符號、側邊欄分頁、截圖模式（隱藏玩家名稱）\n- 網頁介面：可用瀏覽器查看聊天內容（預設關閉）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ChatTwo",
@@ -353,10 +353,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ChatTwo.png",
     "Punchline": "取代遊戲內建聊天視窗，提供分頁、過濾與歷史搜尋。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.25/ChatTwo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.25/ChatTwo.zip",
-    "Changelog": "- 內部：聊天紀錄存檔用的 MessagePack 套件升到 3.1.12，修正已知弱點（功能與既有紀錄不變）\n- 動態表情只接受 GIF 圖檔，下載或快取裡的其他格式一律當作載入失敗",
-    "LastUpdate": 1797518085
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.26/ChatTwo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.26/ChatTwo.zip",
+    "Changelog": "- 聊天視窗：拖曳改變視窗寬度時不再每一幀重畫所有重複訊息組，只改高度時不再整份重量",
+    "LastUpdate": 1797890440
   },
   {
     "Author": "Nylfae",
@@ -1229,7 +1229,7 @@
     "Author": "veyn",
     "Name": "vnavmesh",
     "InternalName": "vnavmesh",
-    "AssemblyVersion": "7.30.0.17",
+    "AssemblyVersion": "7.30.0.18",
     "Description": "自動在世界中移動角色的輔助工具，能巧妙地避開各種障礙物。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/vnavmesh",
@@ -1253,10 +1253,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/vnavmesh.png",
     "Punchline": "自動移動吧！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.17/vnavmesh.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.17/vnavmesh.zip",
-    "Changelog": "- 內部整理：設定頁的勾選框與滑桿加說明圖示收成一份（功能不變）\n- 內部整理：兩個尋路入口的取消來源與計數外殼收成一份（功能不變）",
-    "LastUpdate": 1797422815
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.18/vnavmesh.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.18/vnavmesh.zip",
+    "Changelog": "- 安裝包附上第三方來源聲明（THIRD-PARTY-NOTICES.md），符合 Navex 導航網格修正資料的 BSD-3-Clause 授權\n- 導航 IPC：新增帶狀態的尋路（分得出走得到、只走到附近、找不到、被取消）、網格世代與「只取消自己的尋路」，舊端點不變\n- 導航：換區、重新載入或其他插件取消全部尋路時，正在算的那一筆尋路改為回報「已取消」，不再交回舊網格的路線\n- 導航：新增「卡住時從原地重算路線」選項（預設關），「移動到」連續 2.5 秒沒進展時從目前位置重算，同一終點最多 3 次\n- 導航：新增「跳上矮平台」選項（預設關），「移動到」可規劃跳上約 0.75～1.5 米高的平台\n- 資訊列（DTR）左右鍵動作可在設定選：未移動時左鍵、移動中左鍵、右鍵可改成走到地圖標記、暫停／繼續、停止移動或重新載入導航網格（預設照舊開關主視窗）\n- 導航網格：永久幽界中央終端一王、二王後的上下傳送、伊爾美格一處斷路、新月島 南征之章西南岸兩處大繞路補上捷徑\n- 加上第三方來源聲明：部分地圖的導航網格修正資料取自 Navex（BSD-3-Clause）\n- 導航網格快取：插件載入約一分鐘後自動刪除再也用不到的舊快取檔（設定頁可關），並顯示快取大小、可手動清理\n- 住宅區的擴建區與原區域各用各的導航網格，在擴建區不再拿到原區域的網格而走不到",
+    "LastUpdate": 1797890512
   },
   {
     "Author": "Team Wrath",
