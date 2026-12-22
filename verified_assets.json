@@ -135,12 +135,12 @@
     "version": "7.30.0.10",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883776661": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.9/LatihasChocobo.zip",
-    "digest": "sha256:cb90d09a4700fd1ab4bc05892aa1c4426911156739c05d68ffdc3aa43e5b3018",
-    "size": 65175,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/920527794": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.10/LatihasChocobo.zip",
+    "digest": "sha256:c0164e8e4e30541839c4dad641d195bbe2af77b6ecb25eb8af355019eff75dc3",
+    "size": 73592,
     "name": "LatihasChocobo",
-    "version": "7.30.0.9",
+    "version": "7.30.0.10",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883781775": {
@@ -279,12 +279,12 @@
     "version": "7.30.0.16",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/918106817": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.18/vnavmesh.zip",
-    "digest": "sha256:ee5ad16e17da497eb9cabfb957a6e46d279e6ee00cdb8f518c83ff1d725d5c48",
-    "size": 655812,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/920330221": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.19/vnavmesh.zip",
+    "digest": "sha256:32453dfce9f0e7215635d53c3fcf10ce14f5fee76e457889c03e591d00ff64a3",
+    "size": 671376,
     "name": "vnavmesh",
-    "version": "7.30.0.18",
+    "version": "7.30.0.19",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/891430739": {

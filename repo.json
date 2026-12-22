@@ -611,7 +611,7 @@
     "Author": "Latihas",
     "Name": "LatihasChocobo",
     "InternalName": "LatihasChocobo",
-    "AssemblyVersion": "7.30.0.9",
+    "AssemblyVersion": "7.30.0.10",
     "Description": "在金碟遊樂園的陸行鳥競賽中替你操作：加速、轉向、跳躍、使用道具與技能。勾選「啟用」後在主介面按「開始」才會動，預設關閉；載入插件、進賽道、登入都不會自動開始。\n\n- 自動迴避陷阱與障礙，主動去撿加速道具與寶箱\n- 賽道記憶：逐場累積賽道資料，跑越多場閃避與過彎越準\n- 自動循環報名（選用，預設關）：回到你設定的地點後開啟任務搜尋器按「參加」，陸行鳥競賽等級到 40 級自動停止\n- 賽道路線圖，以及陸行鳥的等級、屬性與技能等即時資訊\n- 使用前需在「按鍵」頁填入和遊戲一致的按鍵設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/LatihasChocobo",
@@ -631,11 +631,11 @@
     "LoadPriority": 0,
     "Punchline": "自動跑陸行鳥競賽。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.9/LatihasChocobo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.9/LatihasChocobo.zip",
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.10/LatihasChocobo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.10/LatihasChocobo.zip",
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/LatihasChocobo.png",
-    "Changelog": "- 重新整理發布，相依函式庫對齊到最新（功能不變）",
-    "LastUpdate": 1797317198,
+    "Changelog": "- 賽鳥：道具與技能改成看時機使用（新設定「道具／技能看時機使用」，預設開；關掉＝舊做法），並支援技能 3",
+    "LastUpdate": 1797928977,
     "CategoryTags": [
       "Minigames"
     ]
@@ -1229,7 +1229,7 @@
     "Author": "veyn",
     "Name": "vnavmesh",
     "InternalName": "vnavmesh",
-    "AssemblyVersion": "7.30.0.18",
+    "AssemblyVersion": "7.30.0.19",
     "Description": "自動在世界中移動角色的輔助工具，能巧妙地避開各種障礙物。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/vnavmesh",
@@ -1253,10 +1253,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/vnavmesh.png",
     "Punchline": "自動移動吧！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.18/vnavmesh.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.18/vnavmesh.zip",
-    "Changelog": "- 安裝包附上第三方來源聲明（THIRD-PARTY-NOTICES.md），符合 Navex 導航網格修正資料的 BSD-3-Clause 授權\n- 導航 IPC：新增帶狀態的尋路（分得出走得到、只走到附近、找不到、被取消）、網格世代與「只取消自己的尋路」，舊端點不變\n- 導航：換區、重新載入或其他插件取消全部尋路時，正在算的那一筆尋路改為回報「已取消」，不再交回舊網格的路線\n- 導航：新增「卡住時從原地重算路線」選項（預設關），「移動到」連續 2.5 秒沒進展時從目前位置重算，同一終點最多 3 次\n- 導航：新增「跳上矮平台」選項（預設關），「移動到」可規劃跳上約 0.75～1.5 米高的平台\n- 資訊列（DTR）左右鍵動作可在設定選：未移動時左鍵、移動中左鍵、右鍵可改成走到地圖標記、暫停／繼續、停止移動或重新載入導航網格（預設照舊開關主視窗）\n- 導航網格：永久幽界中央終端一王、二王後的上下傳送、伊爾美格一處斷路、新月島 南征之章西南岸兩處大繞路補上捷徑\n- 加上第三方來源聲明：部分地圖的導航網格修正資料取自 Navex（BSD-3-Clause）\n- 導航網格快取：插件載入約一分鐘後自動刪除再也用不到的舊快取檔（設定頁可關），並顯示快取大小、可手動清理\n- 住宅區的擴建區與原區域各用各的導航網格，在擴建區不再拿到原區域的網格而走不到",
-    "LastUpdate": 1797890512
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.19/vnavmesh.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.19/vnavmesh.zip",
+    "Changelog": "- 導航：在水面游泳、路線要潛到水下時可以自動潛水（新設定「路線要潛到水下時自動潛水」，預設關）\n- 導航新增選項「越過路徑點就前進」（預設關）：坐騎衝過路徑點或被擠過頭時，直接改走下一點，不回頭去碰那一點\n- 資訊列「走到地圖標記」比照 /vnav moveflag：標記在屋頂、斷崖上方等走不到的地方時，改走到標記附近走得到的位置\n- /vnav moveflag：地圖標記在屋頂、斷崖上方等走不到的地方時，改走到標記附近走得到的位置（/vnav flyflag 不變）\n- 導航 IPC：新增「走不走得到」與「附近走得到的落點」查詢（Query.Mesh.IsConnected、Query.Mesh.ReachablePointNear），舊端點不變",
+    "LastUpdate": 1797926107
   },
   {
     "Author": "Team Wrath",
