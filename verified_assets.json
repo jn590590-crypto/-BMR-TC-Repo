@@ -135,12 +135,12 @@
     "version": "7.30.0.10",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/923417228": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.13/LatihasChocobo.zip",
-    "digest": "sha256:e9da5be215860b457d77ed5955ea94f9107bb49ca05f226049e629c80b7e9929",
-    "size": 232122,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/926667274": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.16/LatihasChocobo.zip",
+    "digest": "sha256:c81e86d6ea293e4fb80cada5e31f6fb4ef0f6a7be56d902d62a8442cc81b51ba",
+    "size": 240831,
     "name": "LatihasChocobo",
-    "version": "7.30.0.13",
+    "version": "7.30.0.16",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883781775": {
