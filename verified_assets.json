@@ -135,12 +135,12 @@
     "version": "7.30.0.10",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/926667274": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.16/LatihasChocobo.zip",
-    "digest": "sha256:c81e86d6ea293e4fb80cada5e31f6fb4ef0f6a7be56d902d62a8442cc81b51ba",
-    "size": 240831,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/930578531": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.17/LatihasChocobo.zip",
+    "digest": "sha256:b90869866340576274896e214f1b61b56f1a9c5f7f1dce56ed4736cb923b52c2",
+    "size": 242218,
     "name": "LatihasChocobo",
-    "version": "7.30.0.16",
+    "version": "7.30.0.17",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883781775": {
@@ -327,12 +327,12 @@
     "version": "7.30.0.24",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890232092": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.34/Questionable.zip",
-    "digest": "sha256:a6e6fd834bd6495426505533b20a2c3232250914c8a77de13663221487933edc",
-    "size": 2365842,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/930579347": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.35/Questionable.zip",
+    "digest": "sha256:785047b60bbd3ffff91dacd4d76196c3cf25388070103036373a3565501e658b",
+    "size": 2368766,
     "name": "Questionable",
-    "version": "7.30.0.34",
+    "version": "7.30.0.35",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883785505": {
@@ -423,12 +423,12 @@
     "version": "7.30.0.4",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890232099": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.34/GatheringPathRenderer.zip",
-    "digest": "sha256:98a92848cf98a0d625341014655b8386de49ffc98221ba4ba55d5418f91def6b",
-    "size": 1232884,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/930579341": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.35/GatheringPathRenderer.zip",
+    "digest": "sha256:4786f2008f936d80dc1c6e2c50df9c00fa1daed0513e2842ec0ea979ee459fd8",
+    "size": 1232887,
     "name": "GatheringPathRenderer",
-    "version": "7.30.0.34",
+    "version": "7.30.0.35",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/915504510": {
