@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.172",
+    "AssemblyVersion": "7.30.0.173",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.172/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.172/BossModReborn.zip",
-    "Changelog": "- 騷亂坑道銅鈴銅山（困難）百臂主腦巨人：新增模組，場地是依地形推的近似範圍（S 形棧橋），標出黑暗大火焰、炸彈自爆、撐岩巨人的超壓斧與首領順劈",
-    "LastUpdate": 1797890470,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.173/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.173/BossModReborn.zip",
+    "Changelog": "- 導航：深宮「走到目標房間」遇到走不到終點的路線時改成走到路線終點就停，不再直線撞牆；尋路被其他插件取消時不再當成找不到路",
+    "LastUpdate": 1798099179,
     "CategoryTags": [
       "Jobs"
     ]
@@ -326,7 +326,7 @@
     "Author": "Infi, Anna",
     "Name": "Chat 2",
     "InternalName": "ChatTwo",
-    "AssemblyVersion": "7.30.0.26",
+    "AssemblyVersion": "7.30.0.27",
     "Description": "Chat 2 完整重寫遊戲內建的聊天視窗，分頁、過濾與外觀都能自訂。\n- 分頁數量不限，可讓分頁固定發送到指定頻道，並顯示未讀訊息數\n- 每個分頁可自訂訊息過濾條件；頻道顏色與字型大小可調整\n- 聊天記錄存在本機，可在聊天歷史視窗依日期、頻道與關鍵字搜尋\n- 右鍵玩家名字可傳送好友申請、加入到黑名單\n- 表情符號、側邊欄分頁、截圖模式（隱藏玩家名稱）\n- 網頁介面：可用瀏覽器查看聊天內容（預設關閉）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ChatTwo",
@@ -353,10 +353,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ChatTwo.png",
     "Punchline": "取代遊戲內建聊天視窗，提供分頁、過濾與歷史搜尋。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.26/ChatTwo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.26/ChatTwo.zip",
-    "Changelog": "- 聊天視窗：拖曳改變視窗寬度時不再每一幀重畫所有重複訊息組，只改高度時不再整份重量",
-    "LastUpdate": 1797890440
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.27/ChatTwo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.27/ChatTwo.zip",
+    "Changelog": "- 聊天視窗：彈出視窗可以放多個標籤頁（拖曳或右鍵合併／分離），位置依標籤頁記住",
+    "LastUpdate": 1798106293
   },
   {
     "Author": "Nylfae",
@@ -468,7 +468,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "GatherBuddy Reborn",
     "InternalName": "GatherbuddyReborn",
-    "AssemblyVersion": "7.30.0.43",
+    "AssemblyVersion": "7.30.0.44",
     "Description": "採集與釣魚的助手：用物品名稱找出採集點與釣場，追蹤限時採集點的出現時間與天氣，並可自動採集。\n- 自動採集（啟用後才開始）：依清單自動導航、採集並收滿指定數量，途中可自動精選、精製魔晶石與修理；需搭配 vnavmesh，跨區移動可搭配 Lifestream，釣魚可搭配 AutoHook\n- 自動採集清單：可從 TeamCraft 匯入，其他插件也能把缺的素材加進來（例如 Artisan）；限時採集點的道具會顯示預估還要多久才採得完\n- 提醒與採集視窗：依採集點出現時間與天氣提醒，可自訂多組採集清單快速切換\n- 釣魚計時器、刺魚輔助工具、釣魚紀錄與統計\n- 指令 /gbr 開啟主視窗，/gather <物品名稱> 標出最近的採集點並傳送過去\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/GatherbuddyReborn",
@@ -498,10 +498,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GatherbuddyReborn.png",
     "Punchline": "查詢採集點與釣場，並可自動導航採集。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.43/GatherbuddyReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.43/GatherbuddyReborn.zip",
-    "Changelog": "- 自動採集清單：同一道具同時是採集物與魚時，存檔不再因重複鍵而失敗",
-    "LastUpdate": 1797852119
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.44/GatherbuddyReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.44/GatherbuddyReborn.zip",
+    "Changelog": "- 自動採集：降落點改判「落地後走不走得到採集點」（可以往下跳到採集點的屋頂照舊降落）；地圖標記落點起飛後不再換目的地\n- 自動採集：目的地、降落點或地圖標記落點在走不到的地方（屋頂、岩頂、斷崖上方）時，改走附近走得到的位置",
+    "LastUpdate": 1798099142
   },
   {
     "Author": "img02",
@@ -611,7 +611,7 @@
     "Author": "Latihas",
     "Name": "LatihasChocobo",
     "InternalName": "LatihasChocobo",
-    "AssemblyVersion": "7.30.0.17",
+    "AssemblyVersion": "7.30.0.19",
     "Description": "在金碟遊樂園的陸行鳥競賽中替你操作：加速、轉向、跳躍、使用道具與技能。勾選「啟用」後在主介面按「開始」才會動，預設關閉；載入插件、進賽道、登入都不會自動開始。\n\n- 自動迴避陷阱與障礙，主動去撿加速道具與寶箱\n- 賽道記憶：逐場累積賽道資料，跑越多場閃避與過彎越準\n- 自動循環報名（選用，預設關）：回到你設定的地點後開啟任務搜尋器按「參加」，陸行鳥競賽等級到 40 級自動停止\n- 賽道路線圖，以及陸行鳥的等級、屬性與技能等即時資訊\n- 使用前需在「按鍵」頁填入和遊戲一致的按鍵設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/LatihasChocobo",
@@ -631,11 +631,11 @@
     "LoadPriority": 0,
     "Punchline": "自動跑陸行鳥競賽。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.17/LatihasChocobo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.17/LatihasChocobo.zip",
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.19/LatihasChocobo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.19/LatihasChocobo.zip",
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/LatihasChocobo.png",
-    "Changelog": "- 賽鳥：直送模式的跳躍改由遊戲本機讀跳躍鍵的地方接手（原本幾乎跳不起來）；直送跳躍連續 2 次沒離地，這場自動改回送鍵",
-    "LastUpdate": 1798061434,
+    "Changelog": "- 賽鳥：比賽中開著主視窗時每幀配置從約 14 KB 降到 0（物件表、狀態行與路線圖不再每幀組字串）",
+    "LastUpdate": 1798106279,
     "CategoryTags": [
       "Minigames"
     ]
@@ -679,7 +679,7 @@
     "Author": "NightmareXIV",
     "Name": "Lifestream",
     "InternalName": "Lifestream",
-    "AssemblyVersion": "7.30.0.32",
+    "AssemblyVersion": "7.30.0.33",
     "Description": "用 /li 指令、傳送面板或地圖，快速前往其他世界、城內乙太之晶與住宅。\n- 跨界傳送：/li <世界名稱> 前往其他世界或資料中心；/li 不帶參數會回到自己原本的世界\n- 城內乙太之晶：/li <目的地>，或直接點區域地圖上的城內乙太之晶標記\n- 快捷目的地：市場佈告板、個人房屋、公會房屋、公寓、旅店、大國防聯軍、無人島、新月島、渴望灣與行星法恩娜等\n- 傳送面板與收藏視窗（/li panel）：搜尋、收藏與備註傳送點；乙太之光可設定自訂落點，抵達後自動走過去（需搭配 vnavmesh）\n- 地址簿、自訂指令別名、經好友名單前往好友的房屋（/li friend <好友名字>）\n- /li stop 中止目前所有傳送與移動\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Lifestream",
@@ -706,10 +706,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Lifestream.png",
     "Punchline": "用指令或面板快速前往其他世界、城內乙太之晶與住宅。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.32/Lifestream.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.32/Lifestream.zip",
-    "Changelog": "- 傳送詠唱被打斷時不再卡住任務鏈：詠唱結束後 5 秒仍沒進入讀取畫面，就中止並在聊天欄提示",
-    "LastUpdate": 1797852135
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.33/Lifestream.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Lifestream-v7.30.0.33/Lifestream.zip",
+    "Changelog": "- 野外導航：目的地在屋頂、斷崖上方等走不到的地方時，改走到附近走得到的位置（需要 vnavmesh 7.30.0.19 以上）",
+    "LastUpdate": 1798099140
   },
   {
     "Author": "apetih",
@@ -988,7 +988,7 @@
     "Author": "Taurenkey, Kagekazu",
     "Name": "Saucy",
     "InternalName": "Saucy",
-    "AssemblyVersion": "7.30.0.27",
+    "AssemblyVersion": "7.30.0.28",
     "Description": "金碟遊樂園多款小遊戲的自動化與輔助。\n- 九宮幻卡：自動對戰、出牌與重賽，追蹤缺卡與 NPC 解鎖狀態，可自動出售重複的卡片\n- 仙人微彩自動翻格並選出最佳的線；仙人仙彩自動填入號碼，扣款確認仍由你自己按\n- G.A.T.E.：暴風倖存者、空軍裝甲駕駛員、搶救小雛鳥大作戰等小遊戲自動化，可依時段走去報名（各有開關）\n- 金碟遊樂園導航：選擇活動地點自動前往；需搭配 vnavmesh，沒裝時改在地圖上標出目的地\n- 金碟幣收益統計；/saucy stop 一次停下所有自動化\n- 指令 /saucy 開啟主視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Saucy",
@@ -1010,10 +1010,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Saucy.png",
     "Punchline": "自動化金碟遊樂園的小遊戲與九宮幻卡。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.27/Saucy.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.27/Saucy.zip",
-    "Changelog": "- 九宮幻卡：放開卡後馬上又拿起、這次在你的回合放開（沒出牌）時，不再因對手剛出的牌誤判成你出了牌而讓自動出牌多等 15 秒\n- 九宮幻卡：對手回合拿起卡、拖著等到輪到你才放開（沒出牌）時，不再誤判成你出了牌而讓自動出牌多等 15 秒\n- 九宮幻卡：對手回合拖了快捷列或背包、放開後對手剛好出牌時，不再誤判成你出了牌而讓自動出牌多等 15 秒\n- 九宮幻卡：你自己用滑鼠拖卡（或點一下拿起卡）時自動出牌會先暫停，放開後依目前盤面再判斷，避免遊戲崩潰",
-    "LastUpdate": 1797852147,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.28/Saucy.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.28/Saucy.zip",
+    "Changelog": "- 孤樹無援／礦脈探索直送：樹結束但沒砍倒時不再翻倍；耐久變化對不上時礦脈不翻倍；兩台直送不再互相拆掉\n- 登高跳跳樂：停止／急停後這一場的「自動移動」也一起停；暫時拿掉「現場讀碰撞計算」選項；預算路線讀取降頻\n- 登高跳跳樂：新增「開始預算路線（本場）」，照預先算好的路線拿獎盃並跑到終點；讀不到或跑不通時改用舊的自動移動＋跳躍\n- 授權改為 AGPL-3.0-or-later（原作的 BSD-3 聲明保留在 LICENSE.BSD-3.md）\n- 礦脈探索：新增自動遊玩（自動停力量表、依挖掘手感找礦脈）與直送模式（預設關，每次手動按開始）",
+    "LastUpdate": 1798106346,
     "CategoryTags": [
       "Minigames"
     ]
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.80",
+    "AssemblyVersion": "7.30.0.82",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.80/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.80/TCToolbox.zip",
-    "Changelog": "- 僱員換裝：遊戲不明原因拒絕給僱員穿脫或拿出時整批停下，並把兵裝庫拿出來的裝備放回原位；任務搜尋器排到副本時不開始、套用中暫停",
-    "LastUpdate": 1797852129
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.82/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.82/TCToolbox.zip",
+    "Changelog": "- 主視窗新增用途領域篩選，每頁的模組改依領域與固定編號排序",
+    "LastUpdate": 1798106319
   },
   {
     "Author": "daemitus, MidoriKami",
