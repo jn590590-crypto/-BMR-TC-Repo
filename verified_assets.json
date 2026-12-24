@@ -135,12 +135,12 @@
     "version": "7.30.0.10",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/933710296": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.19/LatihasChocobo.zip",
-    "digest": "sha256:1c552ad1feeb3c4c1d655a227e17aed8d1192f866b0671ee3bd4ff661dc9f45f",
-    "size": 242549,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/935948285": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.21/LatihasChocobo.zip",
+    "digest": "sha256:e1841f3b0873286ffd984d7fd0c41d7d5f169c81bf8e16d1511e14a645ed6b2c",
+    "size": 257829,
     "name": "LatihasChocobo",
-    "version": "7.30.0.19",
+    "version": "7.30.0.21",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883781775": {
@@ -359,12 +359,12 @@
     "version": "7.30.0.26",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883774477": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.13/ChilledLeves.zip",
-    "digest": "sha256:3926b608ebd7c5ad22878a87f7bc7dc3d577c1504a4d57341c4f502bdb142e94",
-    "size": 550339,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/934878008": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.14/ChilledLeves.zip",
+    "digest": "sha256:e7c64f0f7242c6e87429b4476dbd376418a8cd6c949990c3ab94e9c6823f76ce",
+    "size": 569286,
     "name": "ChilledLeves",
-    "version": "7.30.0.13",
+    "version": "7.30.0.14",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890158463": {
@@ -407,12 +407,12 @@
     "version": "7.30.0.12",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/933711131": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.82/TCToolbox.zip",
-    "digest": "sha256:9291ef22ab4c0ed6ac71a17258038b95284f4c04f497280c145bde5ba6d0bf10",
-    "size": 2261278,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/935948920": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.83/TCToolbox.zip",
+    "digest": "sha256:6f7cc0a3649ddf53cd5c304bc3b5a31565fc89d5e60c125828574a4011ac8cf2",
+    "size": 2261467,
     "name": "TCToolbox",
-    "version": "7.30.0.82",
+    "version": "7.30.0.83",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883786751": {

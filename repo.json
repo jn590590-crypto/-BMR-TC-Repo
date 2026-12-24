@@ -611,7 +611,7 @@
     "Author": "Latihas",
     "Name": "LatihasChocobo",
     "InternalName": "LatihasChocobo",
-    "AssemblyVersion": "7.30.0.19",
+    "AssemblyVersion": "7.30.0.21",
     "Description": "在金碟遊樂園的陸行鳥競賽中替你操作：加速、轉向、跳躍、使用道具與技能。勾選「啟用」後在主介面按「開始」才會動，預設關閉；載入插件、進賽道、登入都不會自動開始。\n\n- 自動迴避陷阱與障礙，主動去撿加速道具與寶箱\n- 賽道記憶：逐場累積賽道資料，跑越多場閃避與過彎越準\n- 自動循環報名（選用，預設關）：回到你設定的地點後開啟任務搜尋器按「參加」，陸行鳥競賽等級到 40 級自動停止\n- 賽道路線圖，以及陸行鳥的等級、屬性與技能等即時資訊\n- 使用前需在「按鍵」頁填入和遊戲一致的按鍵設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/LatihasChocobo",
@@ -631,11 +631,11 @@
     "LoadPriority": 0,
     "Punchline": "自動跑陸行鳥競賽。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.19/LatihasChocobo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.19/LatihasChocobo.zip",
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.21/LatihasChocobo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.21/LatihasChocobo.zip",
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/LatihasChocobo.png",
-    "Changelog": "- 賽鳥：比賽中開著主視窗時每幀配置從約 14 KB 降到 0（物件表、狀態行與路線圖不再每幀組字串）",
-    "LastUpdate": 1798106279,
+    "Changelog": "- 賽鳥：連跳時上一跳還在空中、或往下坡掉的時候不再白按跳躍，改等落地／高度穩定再跳\n- 賽鳥：比賽中每幀配置降到 0（賽道記憶、技能列、體力與進度讀取不再每幀建清單、閉包與字串）",
+    "LastUpdate": 1798134823,
     "CategoryTags": [
       "Minigames"
     ]
@@ -1583,7 +1583,7 @@
     "Author": "Ice",
     "Name": "Chilled Leves",
     "InternalName": "ChilledLeves",
-    "AssemblyVersion": "7.30.0.13",
+    "AssemblyVersion": "7.30.0.14",
     "Description": "理符任務輔助工具：讓你挑選想接的理符任務，並自動前往接取、執行與繳交。注意：必須先安裝 vnavmesh 才能使用。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ChilledLeves",
@@ -1608,10 +1608,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ChilledLeves.png",
     "Punchline": "理符任務，冰鎮上桌。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.13/ChilledLeves.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.13/ChilledLeves.zip",
-    "Changelog": "- 重新整理發布，相依函式庫對齊到最新（功能不變）",
-    "LastUpdate": 1797316927
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.14/ChilledLeves.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.14/ChilledLeves.zip",
+    "Changelog": "- 理符：戰鬥理符診斷不再讀任務欄字串與理符 director 尾端欄位\n- 理符：戰鬥理符診斷改走較安全的讀取路徑\n- 理符：新增戰鬥理符清單（僅顯示）與戰鬥理符診斷紀錄",
+    "LastUpdate": 1798121205
   },
   {
     "Author": "Ice",
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.82",
+    "AssemblyVersion": "7.30.0.83",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.82/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.82/TCToolbox.zip",
-    "Changelog": "- 主視窗新增用途領域篩選，每頁的模組改依領域與固定編號排序",
-    "LastUpdate": 1798106319
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.83/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.83/TCToolbox.zip",
+    "Changelog": "- 前線目標面板與周邊玩家清單視窗：繪製時每幀不再配置記憶體，畫面與行為不變",
+    "LastUpdate": 1798134807
   },
   {
     "Author": "daemitus, MidoriKami",
