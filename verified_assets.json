@@ -223,12 +223,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/941134271": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.29/Saucy.zip",
-    "digest": "sha256:41e002ce607ea175a302d1c0ab8be146a1e617d246888e59a15421d5921b4d57",
-    "size": 11600635,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/942298349": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.30/Saucy.zip",
+    "digest": "sha256:0ddeea7725ba6c243397530762b289318b1b3f9aaf30fa29493861cf9361883a",
+    "size": 11601419,
     "name": "Saucy",
-    "version": "7.30.0.29",
+    "version": "7.30.0.30",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890296408": {
@@ -327,12 +327,12 @@
     "version": "7.30.0.24",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/930579347": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.35/Questionable.zip",
-    "digest": "sha256:785047b60bbd3ffff91dacd4d76196c3cf25388070103036373a3565501e658b",
-    "size": 2368766,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/942299059": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.36/Questionable.zip",
+    "digest": "sha256:15256e2997d6d871f5b11af2632e604df0c9eb86da8c8aa62bd7d9f99b091e4b",
+    "size": 2369114,
     "name": "Questionable",
-    "version": "7.30.0.35",
+    "version": "7.30.0.36",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883785505": {
@@ -359,12 +359,12 @@
     "version": "7.30.0.26",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/934878008": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.14/ChilledLeves.zip",
-    "digest": "sha256:e7c64f0f7242c6e87429b4476dbd376418a8cd6c949990c3ab94e9c6823f76ce",
-    "size": 569286,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/942298089": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChilledLeves-v7.30.0.15/ChilledLeves.zip",
+    "digest": "sha256:909557e2f6bff74fe23920143064af0d532de1c7f6c6ba2561830e5eec35fed0",
+    "size": 569302,
     "name": "ChilledLeves",
-    "version": "7.30.0.14",
+    "version": "7.30.0.15",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/941040986": {
@@ -423,12 +423,12 @@
     "version": "7.30.0.4",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/930579341": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.35/GatheringPathRenderer.zip",
-    "digest": "sha256:4786f2008f936d80dc1c6e2c50df9c00fa1daed0513e2842ec0ea979ee459fd8",
-    "size": 1232887,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/942299060": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatheringPathRenderer-v7.30.0.36/GatheringPathRenderer.zip",
+    "digest": "sha256:25adba49db896fe618f425edce8fe8ffab7f165c7081f0bcc335a469cddf3489",
+    "size": 1232903,
     "name": "GatheringPathRenderer",
-    "version": "7.30.0.35",
+    "version": "7.30.0.36",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/915504510": {
