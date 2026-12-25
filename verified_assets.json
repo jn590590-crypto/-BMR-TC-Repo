@@ -31,12 +31,12 @@
     "version": "7.30.0.39",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/915504213": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.53/AutoRetainer.zip",
-    "digest": "sha256:1b391787889b986068189db55de4756b75164220798e0b8dd84d4d5d07e89c53",
-    "size": 2035315,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/940219415": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.54/AutoRetainer.zip",
+    "digest": "sha256:8da3448c1f87e3a099d658a4842c2f786f245d3502aaeb0769fe3b40fce65f73",
+    "size": 2035328,
     "name": "AutoRetainer",
-    "version": "7.30.0.53",
+    "version": "7.30.0.54",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883774815": {
@@ -55,12 +55,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/933171124": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.173/BossModReborn.zip",
-    "digest": "sha256:ce82cbe7a9c36f1ddce2be14b5b39f47d6d816cdcd62e33c5908c104fac5c149",
-    "size": 11168386,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/940219486": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.174/BossModReborn.zip",
+    "digest": "sha256:a00fe81724983347ff0f9fae561aecde8dc0668f89107c75df82d485a51c55ed",
+    "size": 11168571,
     "name": "BossModReborn",
-    "version": "7.30.0.173",
+    "version": "7.30.0.174",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883780643": {
@@ -135,12 +135,12 @@
     "version": "7.30.0.10",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/935948285": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.21/LatihasChocobo.zip",
-    "digest": "sha256:e1841f3b0873286ffd984d7fd0c41d7d5f169c81bf8e16d1511e14a645ed6b2c",
-    "size": 257829,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/941040955": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.23/LatihasChocobo.zip",
+    "digest": "sha256:93f20010bac874a7061d235c7b73ac5e4fba02fde4e338a360d451309543e0b1",
+    "size": 259206,
     "name": "LatihasChocobo",
-    "version": "7.30.0.21",
+    "version": "7.30.0.23",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883781775": {
@@ -223,12 +223,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/933710612": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.28/Saucy.zip",
-    "digest": "sha256:85eed157e256482e1e66ec341115b497864da35c3ce45a187706f066b26db632",
-    "size": 11371545,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/941134271": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.29/Saucy.zip",
+    "digest": "sha256:41e002ce607ea175a302d1c0ab8be146a1e617d246888e59a15421d5921b4d57",
+    "size": 11600635,
     "name": "Saucy",
-    "version": "7.30.0.28",
+    "version": "7.30.0.29",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890296408": {
@@ -287,12 +287,12 @@
     "version": "7.30.0.19",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/891430739": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.81/WrathCombo.zip",
-    "digest": "sha256:0d52c72b0fbd46ad8cf7c46f386599c041efdbee1cdb2ace8a4a54f1c6f95ffc",
-    "size": 1505067,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/940218728": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.82/WrathCombo.zip",
+    "digest": "sha256:a1d76c92bbb8834155fb8b410a6eaa522b5b5b19c68379c568fc4cbdbfaf73d2",
+    "size": 1505296,
     "name": "WrathCombo",
-    "version": "7.30.0.81",
+    "version": "7.30.0.82",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883785079": {
@@ -367,12 +367,12 @@
     "version": "7.30.0.14",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890158463": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.107/ICE.zip",
-    "digest": "sha256:7042ea15791b6049f0e1e3ab89dcf3b464155c2282beb2f36cda24cafd067c74",
-    "size": 2824447,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/941040986": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ICE-v7.30.0.108/ICE.zip",
+    "digest": "sha256:8c9d9918d4e224ea1f9aab0ef7864b6d5e07a9e769f398726e0c4f170ec69733",
+    "size": 2824968,
     "name": "ICE",
-    "version": "7.30.0.107",
+    "version": "7.30.0.108",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883772417": {
@@ -391,12 +391,12 @@
     "version": "7.30.0.4",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890158235": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.50/Marketbuddy.zip",
-    "digest": "sha256:a9e2d69224506b9afa2f2b1ddb22edd1532fbf221412c6e119b800a674c225ca",
-    "size": 722975,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/940218397": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.51/Marketbuddy.zip",
+    "digest": "sha256:3e2e484e495fd1221bd1863e3fda961fc2c4c14baefefd3775344bbe31b334ee",
+    "size": 723297,
     "name": "Marketbuddy",
-    "version": "7.30.0.50",
+    "version": "7.30.0.51",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890230118": {
