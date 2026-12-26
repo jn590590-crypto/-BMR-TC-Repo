@@ -135,12 +135,12 @@
     "version": "7.30.0.10",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/945561494": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.24/LatihasChocobo.zip",
-    "digest": "sha256:61af4128de256644a06163df93321c6df98273dd9f9d79e7008b65219996583b",
-    "size": 259563,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/946889499": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.25/LatihasChocobo.zip",
+    "digest": "sha256:8bbb157561a0cd4774bc167fdea12e2befc9f33f98b365e383f34c15835a0ba7",
+    "size": 259686,
     "name": "LatihasChocobo",
-    "version": "7.30.0.24",
+    "version": "7.30.0.25",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883781775": {
@@ -511,12 +511,12 @@
     "version": "7.30.0.23",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883787649": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.17/SortaKinda.zip",
-    "digest": "sha256:bf01f2a1260b7f00eb96102c6cf70f8eaf3c7fb7233a6b1e0c2a67e4860ea93b",
-    "size": 1170715,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/946889981": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.18/SortaKinda.zip",
+    "digest": "sha256:a0730c4c6b9dc985ac0626f1d5cddf5e514f025a048fcd6120f636f17176e915",
+    "size": 1172052,
     "name": "SortaKinda",
-    "version": "7.30.0.17",
+    "version": "7.30.0.18",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883787280": {
