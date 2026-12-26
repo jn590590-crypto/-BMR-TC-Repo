@@ -611,7 +611,7 @@
     "Author": "Latihas",
     "Name": "LatihasChocobo",
     "InternalName": "LatihasChocobo",
-    "AssemblyVersion": "7.30.0.23",
+    "AssemblyVersion": "7.30.0.24",
     "Description": "在金碟遊樂園的陸行鳥競賽中替你操作：加速、轉向、跳躍、使用道具與技能。勾選「啟用」後在主介面按「開始」才會動，預設關閉；載入插件、進賽道、登入都不會自動開始。\n\n- 自動迴避陷阱與障礙，主動去撿加速道具與寶箱\n- 沿內建賽道路線跑；整排擋住賽道的陷阱改用跳的，直線連續的陷阱先貼左側邊界再跳\n- 自動循環報名（選用，預設關）：回到你設定的地點後開啟任務搜尋器按「參加」，陸行鳥競賽等級到 40 級自動停止\n- 賽道路線圖，以及陸行鳥的等級、屬性與技能等即時資訊\n- 使用前需在「按鍵」頁填入和遊戲一致的按鍵設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/LatihasChocobo",
@@ -631,11 +631,11 @@
     "LoadPriority": 0,
     "Punchline": "自動跑陸行鳥競賽。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.23/LatihasChocobo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.23/LatihasChocobo.zip",
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.24/LatihasChocobo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/LatihasChocobo-v7.30.0.24/LatihasChocobo.zip",
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/LatihasChocobo.png",
-    "Changelog": "- 賽鳥：跳躍校正的出廠值與清除紀錄後的回填值改成實測中位數（最高點 1.29 秒、高 1.4），清完不再前幾跳偏晚\n- 賽鳥：整排擋住賽道的陷阱改用跳的、直線連續的陷阱先貼左側邊界再跳；更新後清除舊紀錄並新增「清除紀錄」按鈕；移除邊界校正與賽道記憶轉向等舊實驗功能",
-    "LastUpdate": 1798208829,
+    "Changelog": "- 賽鳥：修正速度讀數在高幀率下凍結、只有實際的一半左右（起跳與閃避都算太近）；跳紫減速改在抵達前約 0.7 秒按下",
+    "LastUpdate": 1798277113,
     "CategoryTags": [
       "Minigames"
     ]
