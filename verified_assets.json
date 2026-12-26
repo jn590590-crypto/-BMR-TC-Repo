@@ -31,12 +31,12 @@
     "version": "7.30.0.39",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/940219415": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.54/AutoRetainer.zip",
-    "digest": "sha256:8da3448c1f87e3a099d658a4842c2f786f245d3502aaeb0769fe3b40fce65f73",
-    "size": 2035328,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/944451870": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.55/AutoRetainer.zip",
+    "digest": "sha256:8fcd436d3a0197a38158a13aafa4dd9a57bba39bc0a27920875ed821f9cdecc4",
+    "size": 2035989,
     "name": "AutoRetainer",
-    "version": "7.30.0.54",
+    "version": "7.30.0.55",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883774815": {
@@ -55,12 +55,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/940219486": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.174/BossModReborn.zip",
-    "digest": "sha256:a00fe81724983347ff0f9fae561aecde8dc0668f89107c75df82d485a51c55ed",
-    "size": 11168571,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/944452236": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.175/BossModReborn.zip",
+    "digest": "sha256:2c14a8f6a2744e315ab26e4ab3109f89e81912b363936832b11655345ab0c0fb",
+    "size": 11169136,
     "name": "BossModReborn",
-    "version": "7.30.0.174",
+    "version": "7.30.0.175",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883780643": {
@@ -407,12 +407,12 @@
     "version": "7.30.0.12",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/935948920": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.83/TCToolbox.zip",
-    "digest": "sha256:6f7cc0a3649ddf53cd5c304bc3b5a31565fc89d5e60c125828574a4011ac8cf2",
-    "size": 2261467,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/944451749": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.84/TCToolbox.zip",
+    "digest": "sha256:48baf559c88c10d505b6f382b0eda7d5d245f2c4d72c1d9838c7ef5b4326a3b0",
+    "size": 2262441,
     "name": "TCToolbox",
-    "version": "7.30.0.83",
+    "version": "7.30.0.84",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883786751": {
