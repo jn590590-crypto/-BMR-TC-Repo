@@ -15,12 +15,12 @@
     "version": "7.30.0.76",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890158564": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoDuty-v7.30.0.41/AutoDuty.zip",
-    "digest": "sha256:6cfa552f8a1fe71a8fbdeff205f128d3763f040f5575c948ff49994f4f0c46d9",
-    "size": 1536719,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/959053151": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoDuty-v7.30.0.42/AutoDuty.zip",
+    "digest": "sha256:725627f89244f41538bf1dd56c17e265d79d4b1ea487582962a436f0dc9130f2",
+    "size": 1540405,
     "name": "AutoDuty",
-    "version": "7.30.0.41",
+    "version": "7.30.0.42",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890296316": {
@@ -71,12 +71,12 @@
     "version": "7.30.0.5",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/956473199": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.28/ChatTwo.zip",
-    "digest": "sha256:662f853efa6614e03feb582786a583325a6433f15c484a74c510f5f8efb3d248",
-    "size": 3660032,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/959066978": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/ChatTwo-v7.30.0.29/ChatTwo.zip",
+    "digest": "sha256:b890a6b42f8c9ab514fbd5274521048b268e50e536ada345ad3eb229bf0a7909",
+    "size": 3663644,
     "name": "ChatTwo",
-    "version": "7.30.0.28",
+    "version": "7.30.0.29",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883784307": {
@@ -111,12 +111,12 @@
     "version": "7.30.0.45",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883780835": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HuntHelper-v7.30.0.11/HuntHelper.zip",
-    "digest": "sha256:cf05caabfec419a1755d97842d9cd38f695615ec0125b6add401363e0c1ea64f",
-    "size": 517867,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/959066838": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HuntHelper-v7.30.0.12/HuntHelper.zip",
+    "digest": "sha256:09ab15eb2af561f6ae9624d09488ca35a86a319b4012aca9bf5254bb23b35d8a",
+    "size": 517846,
     "name": "HuntHelper",
-    "version": "7.30.0.11",
+    "version": "7.30.0.12",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/950368231": {
@@ -399,12 +399,12 @@
     "version": "7.30.0.12",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/956473346": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.86/TCToolbox.zip",
-    "digest": "sha256:ec6d38a488aa2c08588b01bd7c8dcb279d56157dbdf8b5de2f1d68bac8722cea",
-    "size": 2285778,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/959067133": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.87/TCToolbox.zip",
+    "digest": "sha256:1a665ae6f18426c1c65b60cdff5f5699ade004566ca8e1de89687609148cd47d",
+    "size": 2295032,
     "name": "TCToolbox",
-    "version": "7.30.0.86",
+    "version": "7.30.0.87",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883786751": {
