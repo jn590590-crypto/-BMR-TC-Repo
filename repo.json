@@ -988,7 +988,7 @@
     "Author": "Taurenkey, Kagekazu",
     "Name": "Saucy",
     "InternalName": "Saucy",
-    "AssemblyVersion": "7.30.0.31",
+    "AssemblyVersion": "7.30.0.32",
     "Description": "金碟遊樂園多款小遊戲的自動化與輔助。\n- 九宮幻卡：自動對戰、出牌與重賽，追蹤缺卡與 NPC 解鎖狀態，可自動出售重複的卡片\n- 仙人微彩自動翻格並選出最佳的線；仙人仙彩自動填入號碼，扣款確認仍由你自己按\n- G.A.T.E.：暴風倖存者、空軍裝甲駕駛員、搶救小雛鳥大作戰等小遊戲自動化，可依時段走去報名（各有開關）\n- 金碟遊樂園導航：選擇活動地點自動前往；需搭配 vnavmesh，沒裝時改在地圖上標出目的地\n- 金碟幣收益統計；/saucy stop 一次停下所有自動化\n- 指令 /saucy 開啟主視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Saucy",
@@ -1010,10 +1010,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Saucy.png",
     "Punchline": "自動化金碟遊樂園的小遊戲與九宮幻卡。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.31/Saucy.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.31/Saucy.zip",
-    "Changelog": "- 九宮幻卡：玩家發來的對局確認框不再自動按「是」；判斷不出確認框來自 NPC 時聊天欄提示一次\n- 九宮幻卡：對玩家或認不出對手的牌局不再自動出牌、選卡組、接受挑戰或連戰；新增「對玩家牌局顯示出牌提示」（預設關閉）",
-    "LastUpdate": 1798387654,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.32/Saucy.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.32/Saucy.zip",
+    "Changelog": "- 九宮幻卡：判斷 NPC 是否擊敗過改用遊戲自己的查詢，不再誤讀任務完成狀態；判斷不出來時篩選旁標「?」並在聊天欄提示一次\n- 九宮幻卡：補上 TriadBuddy 與 FFTriadBuddy 的 MIT 授權聲明；對玩家牌局的出牌提示程式碼移到獨立目錄（功能不變）",
+    "LastUpdate": 1798666235,
     "CategoryTags": [
       "Minigames"
     ]
@@ -1229,7 +1229,7 @@
     "Author": "veyn",
     "Name": "vnavmesh",
     "InternalName": "vnavmesh",
-    "AssemblyVersion": "7.30.0.19",
+    "AssemblyVersion": "7.30.0.20",
     "Description": "自動在世界中移動角色的輔助工具，能巧妙地避開各種障礙物。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/vnavmesh",
@@ -1253,10 +1253,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/vnavmesh.png",
     "Punchline": "自動移動吧！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.19/vnavmesh.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.19/vnavmesh.zip",
-    "Changelog": "- 導航：在水面游泳、路線要潛到水下時可以自動潛水（新設定「路線要潛到水下時自動潛水」，預設關）\n- 導航新增選項「越過路徑點就前進」（預設關）：坐騎衝過路徑點或被擠過頭時，直接改走下一點，不回頭去碰那一點\n- 資訊列「走到地圖標記」比照 /vnav moveflag：標記在屋頂、斷崖上方等走不到的地方時，改走到標記附近走得到的位置\n- /vnav moveflag：地圖標記在屋頂、斷崖上方等走不到的地方時，改走到標記附近走得到的位置（/vnav flyflag 不變）\n- 導航 IPC：新增「走不走得到」與「附近走得到的落點」查詢（Query.Mesh.IsConnected、Query.Mesh.ReachablePointNear），舊端點不變",
-    "LastUpdate": 1797926107
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.20/vnavmesh.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.20/vnavmesh.zip",
+    "Changelog": "- 導航：邪龍王座龍巢神殿二王後倒下的柱子末端補一條單向步行連結，不再繞回二王",
+    "LastUpdate": 1798666228
   },
   {
     "Author": "Team Wrath",
@@ -1756,7 +1756,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.87",
+    "AssemblyVersion": "7.30.0.88",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1781,10 +1781,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.87/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.87/TCToolbox.zip",
-    "Changelog": "- 新增「登錄道具一鍵使用」(#120)：列出背包裡還沒登錄的寵物、坐騎、管弦樂琴樂譜、九宮幻卡、製作秘笈等登錄類道具，按「開始」後一件一件使用（預設關、手動開始）\n- 信箱一鍵收取(#5)新增「全部標已讀」：信箱開著時手動按下，逐封打開未讀信件再關上（不收取附件、不刪信）\n- 授權改為 AGPL-3.0，並在第三方聲明加上 Mogmail（AGPL-3.0，部分移植、已修改）",
-    "LastUpdate": 1798469353
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.88/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.88/TCToolbox.zip",
+    "Changelog": "- 前線目標面板新增「威脅外框」：俯視小圖上，在前線戰績裡常排進傷害、擊倒或協助前 8 名的敵人點外多畫 1～3 圈（預設關）",
+    "LastUpdate": 1798666214
   },
   {
     "Author": "daemitus, MidoriKami",
@@ -2080,7 +2080,7 @@
     "Author": "MidoriKami",
     "Name": "SortaKinda",
     "InternalName": "SortaKinda",
-    "AssemblyVersion": "7.30.0.19",
+    "AssemblyVersion": "7.30.0.20",
     "Description": "依照你的需求整理物品欄，並維持指定的排序方式。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SortaKinda",
@@ -2104,10 +2104,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SortaKinda.png",
     "Punchline": "全面自訂物品欄排序方式。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.19/SortaKinda.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.19/SortaKinda.zip",
-    "LastUpdate": 1798385811,
-    "Changelog": "- 換角登入時讀設定檔更快（共用元件 KamiLib 更新）"
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.20/SortaKinda.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.20/SortaKinda.zip",
+    "LastUpdate": 1798666223,
+    "Changelog": "- 新增陸行鳥鞍囊排序（設定分頁＋一般設定勾選，預設關）與公會儲物櫃手動整理（打開儲物櫃後在設定頁按開始，每步等伺服器回應、慢慢排）"
   },
   {
     "Author": "ffxiv-tc-port",

@@ -223,12 +223,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/953136639": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.31/Saucy.zip",
-    "digest": "sha256:4585bc6940531e435f030c8e40e1b4fbf344d17727e01f0d8b9afebf462cf55e",
-    "size": 11608231,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974192570": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.32/Saucy.zip",
+    "digest": "sha256:8ffe0e7862407676eba8ca0556ef295bd8fdf6505fea3f249477012768d6b64f",
+    "size": 11609509,
     "name": "Saucy",
-    "version": "7.30.0.31",
+    "version": "7.30.0.32",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890296408": {
@@ -279,12 +279,12 @@
     "version": "7.30.0.16",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/920330221": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.19/vnavmesh.zip",
-    "digest": "sha256:32453dfce9f0e7215635d53c3fcf10ce14f5fee76e457889c03e591d00ff64a3",
-    "size": 671376,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974192602": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/vnavmesh-v7.30.0.20/vnavmesh.zip",
+    "digest": "sha256:3bd24d7eedeebd6c5c8bcf28df51690650cc02925b055f451acbca0adecff3db",
+    "size": 671549,
     "name": "vnavmesh",
-    "version": "7.30.0.19",
+    "version": "7.30.0.20",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/950366851": {
@@ -399,12 +399,12 @@
     "version": "7.30.0.12",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/959067133": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.87/TCToolbox.zip",
-    "digest": "sha256:1a665ae6f18426c1c65b60cdff5f5699ade004566ca8e1de89687609148cd47d",
-    "size": 2295032,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974192908": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.88/TCToolbox.zip",
+    "digest": "sha256:82c7dbafea3684e9df174ba83aadb2785eec3824449a357bb2a3aaac7f0734d6",
+    "size": 2300386,
     "name": "TCToolbox",
-    "version": "7.30.0.87",
+    "version": "7.30.0.88",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883786751": {
@@ -479,12 +479,12 @@
     "version": "7.30.0.24",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/952999598": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.19/SortaKinda.zip",
-    "digest": "sha256:bfb8d2016c930b823ec8c2c00be4805221a363907686535c0bec9c0c942a2d1b",
-    "size": 1172377,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974192932": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SortaKinda-v7.30.0.20/SortaKinda.zip",
+    "digest": "sha256:b7dc23f089ebf1366f5f117c8ab553dceb6b869c1fa60a616756bc9ff0b8369a",
+    "size": 1182593,
     "name": "SortaKinda",
-    "version": "7.30.0.19",
+    "version": "7.30.0.20",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883772821": {
