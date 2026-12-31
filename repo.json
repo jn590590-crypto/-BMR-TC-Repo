@@ -48,7 +48,7 @@
     "Author": "Taurenkey (Puni.sh)",
     "Name": "Artisan",
     "InternalName": "Artisan",
-    "AssemblyVersion": "7.30.0.76",
+    "AssemblyVersion": "7.30.0.79",
     "Description": "製作輔助插件：依巨集或內建解算器自動按製作技能，並能成批製作。輸入 /artisan 開啟。\n\n- 自動製作：標準與專家配方解算器、Raphael 最佳解、自訂巨集，附模擬器可先試算\n- 製作清單：依序製作多項配方，可從僱員補貨、自動修理、精製魔晶石，也能從 Teamcraft 匯入\n- 搜尋配方：依名稱、職業、等級、星級等條件篩選，填想要幾個成品，勾選多筆一次加入清單\n- 耐力模式：重複製作同一配方，製作之間自動補食物與藥品\n- 清單「開工前」檢查：作業精度、加工精度、素材與背包格位夠不夠\n- 缺的素材可一鍵交給 GatherBuddy Reborn 採集，或依世界列出採購清單（只顯示、不代買）\n- 公會工坊的專案可轉成製作清單\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Artisan",
@@ -72,10 +72,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Artisan.png",
     "Punchline": "自動執行製作技能，支援製作清單與耐力模式。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.76/Artisan.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.76/Artisan.zip",
-    "Changelog": "- 內部整理：清單出錯時的暫停改呼叫「暫停」鈕同一份（功能不變）\n- 內部整理：raphael-cli 路徑與啟動參數收成一份（功能不變）\n- 內部整理：固定巨集「不是後置進展／全通常做不完」兩關的退回判斷收成一份（功能不變）\n- 內部整理：先做素材的步驟展開與同配方連續段計數收成一份（功能不變）\n- 內部整理：字級縮放 Px 收成一份（功能不變）",
-    "LastUpdate": 1797421782
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.79/Artisan.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.79/Artisan.zip",
+    "Changelog": "- SirenCraft（實驗）設定新增子選項「指定為 Raphael 的配方也改用 SirenCraft」：預設關，只在自動使用 SirenCraft 開啟時可用\n- 解算器設定新增「配方支援時自動使用 SirenCraft（實驗）」：預設關，開啟後沒指定解算器的配方優先用 SirenCraft\n- 新增實驗解算器「SirenCraft（實驗）」：預設不選，只有在配方設定的解算器下拉手動指定才會用\n- 收錄 SirenCraft 製作求解器原始碼與權重檔（MIT，授權聲明一併附上）",
+    "LastUpdate": 1798693045
   },
   {
     "Author": "Herculezz",
@@ -507,7 +507,7 @@
     "Author": "img02",
     "Name": "Hunt Helper",
     "InternalName": "HuntHelper",
-    "AssemblyVersion": "7.30.0.12",
+    "AssemblyVersion": "7.30.0.14",
     "Description": "顯示標記重生點的狩獵地圖、A級討伐車隊記錄器（可匯出/匯入分享）、語音播報、聊天通知，以及S級討伐重生計數器\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/HuntHelper",
@@ -532,10 +532,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/HuntHelper.png",
     "Punchline": "狩獵任務雷達＋車隊記錄器＋通知＋S級討伐輔助工具等一應俱全。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HuntHelper-v7.30.0.12/HuntHelper.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HuntHelper-v7.30.0.12/HuntHelper.zip",
-    "Changelog": "- 修正狩獵傳送的乙太之光：水果碼頭與最佳威兔洞選錯",
-    "LastUpdate": 1798469338
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HuntHelper-v7.30.0.14/HuntHelper.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HuntHelper-v7.30.0.14/HuntHelper.zip",
+    "Changelog": "- 狩獵：新增狩獵紀錄視窗（/hhl）列出最近看過的狩獵魔物；傳送改選最近的已共鳴乙太之光\n- 狩獵：德拉瓦尼亞河谷地改傳田園郡並提示都市傳送網出口；馬克連薩斯廣場不再排除",
+    "LastUpdate": 1798676380
   },
   {
     "Author": "Critical_Impact",
@@ -747,7 +747,7 @@
     "Author": "JayceOfSpades",
     "Name": "Mini-Mappingway",
     "InternalName": "MiniMappingway",
-    "AssemblyVersion": "7.30.0.6",
+    "AssemblyVersion": "7.30.0.7",
     "Description": "在小地圖上顯示好友與公會成員的插件。可在設定中自訂標記樣式，並切換是否顯示好友、公會成員或兩者！圖示由 twitter 上的 @Miendoodle 繪製。感謝 nya 提供的點子！\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/MiniMappingway",
@@ -771,10 +771,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/MiniMappingway.png",
     "Punchline": "在小地圖上顯示好友與公會成員的插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/MiniMappingway-v7.30.0.6/MiniMappingway.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/MiniMappingway-v7.30.0.6/MiniMappingway.zip",
-    "Changelog": "- 重新整理發布，相依函式庫對齊到最新（功能不變）",
-    "LastUpdate": 1797316996
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/MiniMappingway-v7.30.0.7/MiniMappingway.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/MiniMappingway-v7.30.0.7/MiniMappingway.zip",
+    "Changelog": "- PvP 雷達新增「威脅外框」：敵方玩家點外依 TC Toolbox 前線戰績的威脅等級多畫 1～3 圈（預設關，需要 TC Toolbox）",
+    "LastUpdate": 1798676366
   },
   {
     "Author": "Jukka",
@@ -954,7 +954,7 @@
     "Author": "UnknownX",
     "Name": "QoL Bar",
     "InternalName": "QoLBar",
-    "AssemblyVersion": "7.30.0.8",
+    "AssemblyVersion": "7.30.0.9",
     "Description": "此插件旨在為聊天指令或其他插件提供簡單、可自訂且隨時可用的介面，\n減少為達成類似效果而需要使用巨集或佔用快捷列空間的需求。\n\n此插件初次啟動時應會顯示在遊戲視窗底部中央的一個小方框。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/QoLBar",
@@ -979,10 +979,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/QoLBar.png",
     "Punchline": "可自訂的 ImGui 快捷列",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/QoLBar-v7.30.0.8/QoLBar.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/QoLBar-v7.30.0.8/QoLBar.zip",
-    "Changelog": "- 重新整理發布，相依函式庫對齊到最新（功能不變）",
-    "LastUpdate": 1797317196
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/QoLBar-v7.30.0.9/QoLBar.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/QoLBar-v7.30.0.9/QoLBar.zip",
+    "Changelog": "- 設定頁「快捷列字型大小」的預設值提示改成滑鼠移上去才組字串（功能不變）\n- 分類與插件選單共用彈窗外框，移除沒人用的成員（功能不變）\n- 精簡程式碼內的長註解（功能不變）",
+    "LastUpdate": 1798674993
   },
   {
     "Author": "Taurenkey, Kagekazu",
@@ -1052,40 +1052,6 @@
     "CategoryTags": [
       "Utility"
     ]
-  },
-  {
-    "Author": "Sonar Team",
-    "Name": "Sonar",
-    "InternalName": "SonarPlugin",
-    "AssemblyVersion": "7.30.0.16",
-    "Description": "偵測並提醒危險標的（狩獵怪物）與 F.A.T.E.，顯示在清單與追蹤器視窗；開啟連線後還能收到其他 Sonar 使用者的回報。\n- 音效與聊天訊息提醒\n- 「連線 Sonar 伺服器」預設關閉：關著時不連線、不送出任何資料，只顯示你自己遇到的\n- 「全域回報貢獻」預設關閉：要主動回報你遇到的危險標的與 F.A.T.E.，需另外開啟（伺服器指定鎖定的項目除外，詳見連線設定的說明）\n- 連線關閉時與 HuntHelper 的通知重疊；兩個都裝的話，建議只在其中一個開啟聊天通知\n- 輸入 /sonar 開啟主視窗，/sonarconfig 開啟設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
-    "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/ffxiv-tc-port/SonarPlugin",
-    "Tags": [
-      "Hunt",
-      "Fate",
-      "Tracker",
-      "危險標的",
-      "狩獵",
-      "S級",
-      "A級",
-      "通知"
-    ],
-    "CategoryTags": [
-      "Utility"
-    ],
-    "DalamudApiLevel": 13,
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SonarPlugin.png",
-    "Punchline": "追蹤危險標的與 F.A.T.E.，可接收其他玩家的回報。",
-    "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SonarPlugin-v7.30.0.16/SonarPlugin.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SonarPlugin-v7.30.0.16/SonarPlugin.zip",
-    "Changelog": "- 重新整理發布，相依函式庫對齊到最新（功能不變）",
-    "LastUpdate": 1797317209
   },
   {
     "Author": "NightmareXIV",
@@ -1756,7 +1722,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.88",
+    "AssemblyVersion": "7.30.0.90",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1781,10 +1747,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.88/TCToolbox.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.88/TCToolbox.zip",
-    "Changelog": "- 前線目標面板新增「威脅外框」：俯視小圖上，在前線戰績裡常排進傷害、擊倒或協助前 8 名的敵人點外多畫 1～3 圈（預設關）",
-    "LastUpdate": 1798666214
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.90/TCToolbox.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.90/TCToolbox.zip",
+    "Changelog": "- 前線目標面板的威脅外框改成只算近 90 天的前線戰績；同一套威脅等級開放給 MiniMappingway 的 PvP 雷達使用",
+    "LastUpdate": 1798676374
   },
   {
     "Author": "daemitus, MidoriKami",

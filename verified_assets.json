@@ -7,12 +7,12 @@
     "version": "7.30.0.11",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890232015": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.76/Artisan.zip",
-    "digest": "sha256:35452cb3774bc6597b3ce7f7e54c5a71569b6b6294ebed97dabadb58c73a7e7d",
-    "size": 3999541,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/976043641": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.79/Artisan.zip",
+    "digest": "sha256:d927d6ae49a74386ae2ab932adad5331dfb1932b05d14f803f79e0c8fc090f3d",
+    "size": 4540910,
     "name": "Artisan",
-    "version": "7.30.0.76",
+    "version": "7.30.0.79",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/959053151": {
@@ -111,12 +111,12 @@
     "version": "7.30.0.45",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/959066838": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HuntHelper-v7.30.0.12/HuntHelper.zip",
-    "digest": "sha256:09ab15eb2af561f6ae9624d09488ca35a86a319b4012aca9bf5254bb23b35d8a",
-    "size": 517846,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974932757": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/HuntHelper-v7.30.0.14/HuntHelper.zip",
+    "digest": "sha256:d623329e06d1c037339a8fad4e4dcf076b299b3455a5eab282a84470bc01b49e",
+    "size": 532059,
     "name": "HuntHelper",
-    "version": "7.30.0.12",
+    "version": "7.30.0.14",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/950368231": {
@@ -167,12 +167,12 @@
     "version": "7.30.0.5",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883781991": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/MiniMappingway-v7.30.0.6/MiniMappingway.zip",
-    "digest": "sha256:bbf0cdb52f3687b52d522f3da4b3f04fe5a83a55a539feededebc3cdabef0651",
-    "size": 55298,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974932801": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/MiniMappingway-v7.30.0.7/MiniMappingway.zip",
+    "digest": "sha256:b721c4c1465f22de68147720a6d533e5a023626a5df99f9fbe3bb215024cf784",
+    "size": 59751,
     "name": "MiniMappingway",
-    "version": "7.30.0.6",
+    "version": "7.30.0.7",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883782287": {
@@ -215,12 +215,12 @@
     "version": "7.30.0.14",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883783586": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/QoLBar-v7.30.0.8/QoLBar.zip",
-    "digest": "sha256:b9f098924a2c46be4ed5dc0df895f54cf60d3217a130620f993462b021609675",
-    "size": 165731,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974826440": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/QoLBar-v7.30.0.9/QoLBar.zip",
+    "digest": "sha256:712933884fc15661bc9536af0b5c19068b0a6f54a08b6f5f9f6a99f9b6139a6c",
+    "size": 165602,
     "name": "QoLBar",
-    "version": "7.30.0.8",
+    "version": "7.30.0.9",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974192570": {
@@ -237,14 +237,6 @@
     "size": 1454187,
     "name": "SomethingNeedDoing",
     "version": "7.30.0.17",
-    "api": 13
-  },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883784014": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/SonarPlugin-v7.30.0.16/SonarPlugin.zip",
-    "digest": "sha256:748e505047e68d0f10cca1faf133bb9784aa0a23b287b782cf73a4d8edfc9f22",
-    "size": 7080671,
-    "name": "SonarPlugin",
-    "version": "7.30.0.16",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/950368777": {
@@ -399,12 +391,12 @@
     "version": "7.30.0.12",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974192908": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.88/TCToolbox.zip",
-    "digest": "sha256:82c7dbafea3684e9df174ba83aadb2785eec3824449a357bb2a3aaac7f0734d6",
-    "size": 2300386,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974933506": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.90/TCToolbox.zip",
+    "digest": "sha256:1d2d29ae8ac25dbbdc20cf66ae0529f0ee3f1618d2c1b91526a0586bcfa91dd1",
+    "size": 2327751,
     "name": "TCToolbox",
-    "version": "7.30.0.88",
+    "version": "7.30.0.90",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883786751": {
