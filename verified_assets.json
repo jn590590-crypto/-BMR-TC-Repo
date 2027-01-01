@@ -31,12 +31,12 @@
     "version": "7.30.0.39",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/950368430": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.56/AutoRetainer.zip",
-    "digest": "sha256:5349f6734431fd891d48f804f4d9d31e3f4e4dfa0436717a9cb39ce59e62dd12",
-    "size": 2036477,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/982068897": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoRetainer-v7.30.0.57/AutoRetainer.zip",
+    "digest": "sha256:49748bd10e00a23ca65bf9999bd06eddcd1f00360bbb4532b6cfd0685d61385e",
+    "size": 2037920,
     "name": "AutoRetainer",
-    "version": "7.30.0.56",
+    "version": "7.30.0.57",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883774815": {
@@ -55,12 +55,12 @@
     "version": "7.30.0.8",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/980090718": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.182/BossModReborn.zip",
-    "digest": "sha256:ccd82489403feda7951de6ea98f304171e26513fe7026d5add150be0a462266c",
-    "size": 11194789,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/983287304": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.186/BossModReborn.zip",
+    "digest": "sha256:52a00bb27aa6d34dd52ec2569cf4031861b3a3459c1059eca71c2ecae5006326",
+    "size": 11188922,
     "name": "BossModReborn",
-    "version": "7.30.0.182",
+    "version": "7.30.0.186",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883780643": {
@@ -175,20 +175,12 @@
     "version": "7.30.0.7",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883782287": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/NecroLens-v7.30.0.10/NecroLens.zip",
-    "digest": "sha256:58a12a6cd6746d7ab0918244c1320bad9b9e466801f9bbc989472763143ddbda",
-    "size": 512915,
-    "name": "NecroLens",
-    "version": "7.30.0.10",
-    "api": 13
-  },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/980089944": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.4/DeepDungeonLens.zip",
-    "digest": "sha256:f8b510152e9096436579a1d997c71a8eb2fceb9e0646510a08e1ff8f7d1df3f6",
-    "size": 649994,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/983286596": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.8/DeepDungeonLens.zip",
+    "digest": "sha256:9e227897dca0a3cc8881acd4c02e7fa64d3734fcd174d8f8f475c0b1fde1e8dc",
+    "size": 864509,
     "name": "DeepDungeonLens",
-    "version": "7.30.0.4",
+    "version": "7.30.0.8",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883782537": {
@@ -197,14 +189,6 @@
     "size": 1096853,
     "name": "NotificationMaster",
     "version": "7.30.0.12",
-    "api": 13
-  },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883783201": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/PalacePal-v7.30.0.13/PalacePal.zip",
-    "digest": "sha256:5adc1a51eddc53f73a5aadd7070af4d3e9e0de0c5ebdf55b5e58e5ab71b4a237",
-    "size": 4143242,
-    "name": "PalacePal",
-    "version": "7.30.0.13",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883782756": {
@@ -231,12 +215,12 @@
     "version": "7.30.0.9",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/977271476": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.33/Saucy.zip",
-    "digest": "sha256:b5b9002ce52dee008f4387da198593b3174737dcef6bc98445cd31ff0dd0e6f8",
-    "size": 11614002,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/982381762": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.35/Saucy.zip",
+    "digest": "sha256:6a91b8963a21be0e92e2e9a29459796fdf05715cae5e6e7928b88704041f5d1b",
+    "size": 11649683,
     "name": "Saucy",
-    "version": "7.30.0.33",
+    "version": "7.30.0.35",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890296408": {
@@ -287,12 +271,12 @@
     "version": "7.30.0.20",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/979375323": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.84/WrathCombo.zip",
-    "digest": "sha256:6b641d2868d328ceb78654c90898802e2dcdd3db0ca30fe4c7599337742abb2d",
-    "size": 1506464,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/983286526": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.86/WrathCombo.zip",
+    "digest": "sha256:604c11a8734051263cebc8e8158887ce30efe7d0d737c63a9626bf012c447d42",
+    "size": 1515238,
     "name": "WrathCombo",
-    "version": "7.30.0.84",
+    "version": "7.30.0.86",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883785079": {
@@ -399,12 +383,12 @@
     "version": "7.30.0.12",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/979876204": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.92/TCToolbox.zip",
-    "digest": "sha256:1a63722baa338823bfe244f093c7e0c453cca0036bba07c4b5fd7f0cca758bff",
-    "size": 2349141,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/982382042": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.95/TCToolbox.zip",
+    "digest": "sha256:f718e9c47da5392aa194c52d96ab3931cdb91e2bec7855ba3e8c265d356c6969",
+    "size": 2340264,
     "name": "TCToolbox",
-    "version": "7.30.0.92",
+    "version": "7.30.0.95",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883786751": {
@@ -413,14 +397,6 @@
     "size": 906030,
     "name": "WondrousTailsSolver",
     "version": "7.30.0.4",
-    "api": 13
-  },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/915504510": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonDex-v7.30.0.11/DeepDungeonDex.zip",
-    "digest": "sha256:fb704962d61b0dff4f9323f4a451966e9af5cf79db4946fb392d2947acad4710",
-    "size": 492762,
-    "name": "DeepDungeonDex",
-    "version": "7.30.0.11",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883788181": {
@@ -471,12 +447,12 @@
     "version": "7.30.0.5",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/952999542": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.24/Mappy.zip",
-    "digest": "sha256:d1f02ed52462f7502c89e77af2a71405a666fed79d8901d2b9cf62f95a207f01",
-    "size": 418835,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/981890549": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Mappy-v7.30.0.25/Mappy.zip",
+    "digest": "sha256:b6ca70fc60c454e512b55443241e38a80101704b24e3bfe8fcb8ab3bb13d8b95",
+    "size": 418861,
     "name": "Mappy",
-    "version": "7.30.0.24",
+    "version": "7.30.0.25",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/974192932": {
