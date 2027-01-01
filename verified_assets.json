@@ -367,12 +367,12 @@
     "version": "7.30.0.4",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/940218397": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.51/Marketbuddy.zip",
-    "digest": "sha256:3e2e484e495fd1221bd1863e3fda961fc2c4c14baefefd3775344bbe31b334ee",
-    "size": 723297,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/983489881": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Marketbuddy-v7.30.0.52/Marketbuddy.zip",
+    "digest": "sha256:28523bef9634ebfd72cfa22ab1560c88fa81d2293544f82b8b0f6fe23dbccadf",
+    "size": 724465,
     "name": "Marketbuddy",
-    "version": "7.30.0.51",
+    "version": "7.30.0.52",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/890230118": {
