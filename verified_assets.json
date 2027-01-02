@@ -7,12 +7,12 @@
     "version": "7.30.0.12",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/980090540": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.81/Artisan.zip",
-    "digest": "sha256:79611452a88bb08c1a86ac352927f17973491c4b80b01c71a4bce1d56dd60eae",
-    "size": 4544009,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/987947462": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.82/Artisan.zip",
+    "digest": "sha256:85f44a2a5b787b75e8115ad1c0567614de1a8aea162ac52ecee11d36079d68f8",
+    "size": 4544008,
     "name": "Artisan",
-    "version": "7.30.0.81",
+    "version": "7.30.0.82",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/959053151": {
