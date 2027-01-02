@@ -383,12 +383,12 @@
     "version": "7.30.0.12",
     "api": 13
   },
-  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/982382042": {
-    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.95/TCToolbox.zip",
-    "digest": "sha256:f718e9c47da5392aa194c52d96ab3931cdb91e2bec7855ba3e8c265d356c6969",
-    "size": 2340264,
+  "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/988392751": {
+    "url": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/TCToolbox-v7.30.0.96/TCToolbox.zip",
+    "digest": "sha256:593e7e87483c9a5760ac638f37cb12f8d5936185f3650fd8a236fa0a57a8ecdf",
+    "size": 2340751,
     "name": "TCToolbox",
-    "version": "7.30.0.95",
+    "version": "7.30.0.96",
     "api": 13
   },
   "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/883786751": {
